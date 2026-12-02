@@ -1,6 +1,6 @@
 # The dictionary codes of James Wilkinson's Spanish correspondence: an identified codebook, its verification, and one mechanical decode
 
-Working report, 2 December 2026. Not peer reviewed.
+Adrian Rollett, with Anthropic's Claude (AI system). Working report, 2 December 2026. Not peer reviewed.
 
 ## 0. What this document is, and is not
 
@@ -8,7 +8,7 @@ Working report, 2 December 2026. Not peer reviewed.
 the Spanish governors of Louisiana. It is offered as an addition to the available evidence, so that people qualified
 to interpret that evidence can check it and use it. It is not a historical interpretation.
 
-**Who made it.** The repository owner is not an academic and claims no expertise in the period, in palaeography or
+**Who made it.** The repository owner, Adrian Rollett, is not an academic and claims no expertise in the period, in palaeography or
 in cryptology. The analysis, the software, the page counts described as "visual" and the text of this report were
 produced by an AI system (Anthropic's Claude) working at the owner's direction over one working session. No
 historian, cryptologist or bibliographer has reviewed any of it.
@@ -484,7 +484,7 @@ That the two tables differ by a constant 10 is Chu et al.'s observation. The glo
 
 | Step | Done by |
 |---|---|
-| Choice of problem, direction, decisions on access and downloads | repository owner |
+| Choice of problem, direction, decisions on access and downloads | Adrian Rollett (repository owner) |
 | Edition search, software, key construction, verification tables, this report | AI assistant (Claude) |
 | Hand counts of dictionary columns from page images ("visual-audit") | AI subagents, from rendered PDF pages |
 | Literature search; screening of archive.org dictionaries; second-dictionary reconstruction test and drafts | AI subagents; outputs spot-checked by the assistant, not independently re-run |
