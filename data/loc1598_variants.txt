@@ -1,0 +1,91 @@
+# Headwords (model-B key text, uncorrected OCR) at every 5/6/8 and 7/9 digit variant of the eight LOC 1598 codes discussed in report section 4.3.
+# The key is off by one entry on p. 188 col. 2: by visual count entry 27 is Impossibility and entry 28 is Impossible.
+# 432.[5]-
+432.[5]-	Yeómanry, I.a collective body of yeon.en
+432.[6]-	Xerk, u, 9,to throw our a horle's hind leg
+432.[8]-	Yes'terday, f. the day laft paft, the day before this
+# 178.[36]=
+175.[35]=	Hermaph'rodite, !. two lexes in one perlon
+175.[36]=	Hermaphrodit'isal, a. partaining to both lexes
+175.[38]=	WHermet'ically ad, in an hermetical manner
+176.[35]=	Highwáy, I. a great mad, & publicpath
+176.[36]=	High'wayman, l. a robber on a great poad
+176.[38]=	Hil'ary, f.a termmhich begins in January
+178.[35]=	Hon'eylets, a. without honer, empty
+178.[36]=	Hon'eymoon, /. thehirlt month atter marriage
+178.[38]=	Hon'or, J. dignity, reputation, virtue, chaltry
+195.[35]=	Intec'toully, ad, contagioully
+195.[36]=	Intect'ive, a. ableto infect or taint
+195.[38]=	Inter, v. a. to induce, conclude trom, otter ¶ da'terence,
+196.[35]=	Hntuhon, l. the act of pouringor ftecping in
+196.[36]=	Iintuhve, a. having the power of intution
+196.[38]=	IIn'gathering,!. harvett-time
+198.[35]=	Infariably, ad. with unfatiable greedinels
+198.[36]=	Infatisfaction, I. want, a difatisfied ftace
+198.[38]=	Infcríbe, v.e. to dedicare, to write in or uron
+# 16.[9]=
+15.[7]=	Angelica, f. the name of a plant (above human
+15.[9]=	Ang'er, f. paflion, rage, the finart of à fore
+16.[7]=	An'iwer, l. a reply, a lolution
+16.[9]=	An'dwerably, ad. luitably, agreeably
+18.[7]=	Appetibil'ity, I. a defirable ftate or quaiity
+18.[9]=	Appetile, f. a goud llomach, anearnelt detre
+# 20.[29]=
+20.[27]=	IArmy,l:abody ot armed mel
+20.[29]=	1Aromat'ics, l. ipices
+# 379.[35]-
+377.[35]-	Thread'en, e. made of or like thread
+377.[36]-	Threap, u. a. toargue much, contead, infitt
+377.[38]-	
+379.[35]-	Lume, f.the meafure of duration, an age, a feafon
+379.[36]-	Ime, u. a. to meafure, regulate, adapt, fit
+379.[38]-	Timekeeper, Tímepiece, Je a clock or watch
+397.[35]-	Vitality, fo the power of fubffting in life
+397.[36]-	Viially, ad. in mannerto give life, ellentially
+397.[38]-	yr'uate, voa. to deprave, lpoil, cossupt
+399.[35]-	Unbil'red, a. unbridled, unreitrained, loofe
+399.[36]-	Unblámable, a. not blamable, innocent
+399.[38]-	Unblench'ed, 6. not dilgraced, not foiled.
+# 155.[25]=
+155.[25]=	Frown, &. a wrinkled look, a look of diflike
+155.[26]=	Frown, u. a. ro thesr diltike by trnwns
+155.[28]=	Frozen, bart, trom to frecze
+156.[25]=	• unud, a. imokiy, vaporous
+156.[26]=	tumigate, u. e. to fmoke, to perfume
+156.[28]=	rumingly, ad, angrily, in a rage
+158.[25]=	Gad'der, l. the malegooie
+158.[26]=	Gaig, I. a number herding togesber; y.x.to go
+158.[28]=	Gau"grenous, a. mortitied, corrupteg
+165.[25]=	Graud'fon, I. the fon of& fon or daughier
+165.[26]=	Grange,/. a tarm
+165.[28]=	Gran'nam or Gran'dam, I. & grandmocher
+166.[25]=	Greem, fo a color, a graffy plain, leares, dec.
+166.[26]=	Green, u.a.1o make green (cOuT
+166.[28]=	Green'ered, a. having greenrh eyes
+168.[25]=	I Guíder, l.a guide, a direétor
+168.[26]=	[ Guild, f. a fosiety, corporation, fraternity
+168.[28]=	I Guíleful, a. treacherous, artful, deceitful
+185.[25]=	Iluftrácion, /. an explanation, au expoluion
+185.[26]=	Illus'trative, a, able or reading to explaca
+185.[28]=	Illus'trious, e. confpicuous, eminent, Doble
+186.[25]=	I'm'minence, J. an immediate ill oi darger,
+186.[26]=	IIm'minent, a impending, threatening
+186.[28]=	IImmis"fon, l. a fending in, an injeétion
+188.[25]=	Impofi"tíon, lo an iujunetion, oppreftios, chezr
+188.[26]=	Impoffibil'ity, 1. an impothble ltare
+188.[28]=	Im'polt, l.a toll, a cuftom ia be paid
+# 50.[5]-
+50.[5]-	Canon'ieale, f. the drefs of the eltablithed clergy
+50.[6]-	Can'onift, f. a profeflor of cauon-law
+50.[8]-	Carronize, a. ai to make a faint
+60.[5]-	Chylopoet'ic, a. formiag chyle
+60.[6]-	Chymical, a made by, or relating so, chymiftry
+60.[8]-	Chym'ift, f.one who praltifes chymúftry
+80.[5]-	Conrexedly, Converty, ad, in a conrex forza
+80.[6]-	Lonvex'ity, Convex'nefs, f. a Ipherical form
+80.[8]-	Lonvey'ance, J.the aft and means of conyeying
+# 79.[23]=
+77.[23]=	Contoráplatire, a, Hudious, thougltful
+79.[23]=	L'onvent'ual, r.a monk, a nua
+97.[23]=	Del'icacy, f. daintinefs, nicery;politoneis;foftnels
+99.[23]=	¡Depónént, (. anevidence upon oath, & verb

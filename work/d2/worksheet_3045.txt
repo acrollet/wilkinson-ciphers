@@ -1,0 +1,211 @@
+# LOC 3045: worksheet. Page numbering G
+# model sheridan_e1780_m3; dictionary candidates run from pred-k to pred+k, * marks the predicted entry; class S=same column, A=adjacent, N=2-5 cols, F=far
+
+L1: 555.[19]- [664]^ [177]^ 626.[11]- 286.[14]= [1078]^ [508]^ [804]^ [664]^ [628]^
+  => {1:REASON} i am {2:SOFT?} {3:FOR} the fates of i have
+   {1} 555.[19]-  = REASON (anchor)   [model: REASON]
+   {2} 626.[11]- c1 [F]: SOCK | SOCKET | SOCLE | SOD | SODALITY | SODDEN | To SODER | SODER | SOEVER | SOFA | *SOFT | SOFT | To SOFTEN | To SOFTEN | SOFTLY | SOFTNER | SOFTNESS | SOHO | To SOIL | SOIL | SOILINESS
+   {3} 286.[14]=  = FOR (anchor)   [model: FOR]
+
+L2: [1208]^ [1106]^ [1216]^ [783]^ 260.[22]- [313]^ [1234]^ [804]^ [1182]^ [664]^ [800]^
+  => wrote to you must {1:EXTENSIVELY} by him of which i now
+   {1} 260.[22]-  = EXTENSIVELY (anchor)   [model: EXTENSIVELY]
+
+L3: [952]^ [160]^ 225.[27]= [17.91]^ 672.[8]- [1216]^ [659]^ [664]^ 556.[13]- [1081]^
+  => send a {1:DUPLICATE} «[17.91]^» {2:TELL} you how i {3:RECEIVE} them
+   {1} 225.[27]=  = DUPLICATE (anchor)   [model: To DUPLICATE]
+   {2} 672.[8]-  = TELL (anchor)   [model: To TELL]
+   {3} 556.[13]-  = RECEIVE (anchor)   [model: To RECEIVE]
+
+L4: [172]^ 417.[16]= [1235]^ ? 603.[6]- [1182]^ 91.[26]= [798]^ 704.[2]= [183]^ [1085]^
+  => and {1:LIKEWISE} me «?» {2:SENTIMENTS} which {3:CANDLELIGHT?} not {4:VARY} as they
+   {1} 417.[16]=  = LIKEWISE (anchor)   [model: LIKEWISE]
+   {2} 603.[6]-  = SENTIMENTS (anchor)   [model: SENTIMENT]
+   {3} 91.[26]= c2 [A]: To C.ANDIFY | CANDLE | CANDLEBERRY-TREE | CANDLEHOLDER | *CANDLELIGHT | CANDLEMAS | CANDLESTICK | CANDLESTUFF | CANDLEWASTER
+   {4} 704.[2]=  = VARY (anchor)   [model: VARY]
+
+L5: [628]^ [170]^ [1167]^ [238]^ 660.[10]- [313]^ [1078]^ 648.[19]- 616.[11]= 555.[12]- [172]^
+  => have all way? [238:bear..best] {1:SUPPORTED} by the {2:STRINGENT} {3:SINOPER?} {4:REAR?} and
+   {1} 660.[10]-  = SUPPORTED (anchor)   [model: To SUPPORT]
+   {2} 648.[19]-  = STRINGENT (anchor)   [model: STRINGENT]
+   {3} 616.[11]= c2 [F]: SINISTER | SINISTROUS | SINISTROUSLY | To SINK | To SINK | SINK | SINLESS | SINLESSNESS | SINNER | SINOFFERING | *SINOPER | To SINUATE | SINUATION | SINUOUS | SINUS | To SIP | SIP | SIPHON | SIPPER | SIPPET | SIR
+   {4} 555.[12]- c1 [S]: REAPER | REAPINGHOOK | *REAR | REAR | To REAR
+
+L6: [1078]^ 455.[16]= 387.[5]= [804]^ [281]^ 162.[1]- [1078]^ 587.[18]= 555.[19]- [172]^ [1078]^
+  => the {1:MUTUAL} {2:INTEREST} of both {3:COUPEE?} the {4:SAME} {5:REASON} and the
+   {1} 455.[16]=  = MUTUAL (anchor)   [model: MUTUAL]
+   {2} 387.[5]=  = INTEREST (anchor)   [model: INTEREST]
+   {3} 162.[1]- c1 [F]: COUNTERVAIL | COUNTERVIEW | To COUNTERWORK | COUNTESS | COUNTING-HOUSE | COUNTLESS | COUNTRY | COUNTRY | COUNTRYMAN | COUNTY | *COUPEE | COUPLE | To COUPLE | To COUPLE | COUPLE-BEGGAR | COUPLET | COURAGE | COURAGEOUS | COURAGEOUSLY | COURAGEOUSNESS | COURANT
+   {4} 587.[18]=  = SAME (anchor)   [model: SAME]
+   {5} 555.[19]-  = REASON (anchor)   [model: REASON]
+
+L7: 537.[18]= 387.[5]= [1213]^ 654.[2]- [172]^ 371.[20]- [664]^ 91.[26]- [798]^ [1173]^ 595.[18]-
+  => {1:PROPITIOUSLY?} {2:INTEREST} [1213:year..you] {3:SUBSTANTIALITY?} and {4:INDEED} i {5:CAN} not well {6:SCREECH?}
+   {1} 537.[18]= c2 [A]: PROPITIATOR | PROPITIATORY | PROPITIATORY | PROPITIOUS | *PROPITIOUSLY | PROPITIOUSNESS | PROPLASM | PROPLASTICE | PROPONENT
+   {2} 387.[5]=  = INTEREST (anchor)   [model: INTEREST]
+   {3} 654.[2]- c1 [N]: To SUBSIGN | To SUBSIST | SUBSISTENCE | SUBSISTENT | SUBSTANCE | SUBSTANTIAL | *SUBSTANTIALITY | SUBSTANTIALLY | SUBSTANTIALNESS | SUBSTANTIALS | To SUBSTANTIATE | SUBSTANTIVE | To SUBSTITUTE
+   {4} 371.[20]-  = INDEED (anchor)   [model: INDEED]
+   {5} 91.[26]-  = CAN (anchor)   [model: CAN]
+   {6} 595.[18]- c1 [F]: SCRATCHES | SCRATCHINGLY | SCRAW | To SCRAWL | SCRAWL | SCRAWLER | SCRAY | To SCREAK | To SCREAM | SCREAM | *SCREECH | To SCREECH | SCREECH OWL | SCREEN | To SCREEN | SCREW | To SCREW | To SCRIBBLE | To SCRIBBLE | SCRIBBLE | SCRIBBLER
+
+L8: [658]^ [1085]^ 91.[26]- 23.[15]- [311]^ [1078]^ 537.[9]- 531.[16]= [804]^ [811]^ [841]^
+  => how they {1:CAN} {2:ALTER} but the {3:To PROPAGATE?} {4:PRINCIPLE} of our plan
+   {1} 91.[26]-  = CAN (anchor)   [model: CAN]
+   {2} 23.[15]-  = ALTER (anchor)   [model: To ALTER]
+   {3} 537.[9]- c1 [S]: PROP | PROPAGABLE | *To PROPAGATE | To PROP AG ATE | PROPAGATION
+   {4} 531.[16]=  = PRINCIPLE (anchor)   [model: PRINCIPLE]
+
+L9: [1162]^ [172]^ [1218]^ [783]^ [222]^ [1078]^ 391.[21]- [804]^ [61]^ [183]^ [570]^ [1078]^
+  => was and your must been the {1:INTRINSECATE?} of k as from the
+   {1} 391.[21]- c1 [A]: INTRIGUER | INTRIGUINGLY | INTRINSECAL | INTRINSECALLY | *INTRINSECATE | INTRINSICK | To INTRODUCE | INTRODUCER | INTRODUCTION
+
+L10: 62.[17]- y [1162]^ 538.[7]- [1106]^ [1078]^ 477.[24]= [969]^ [804]^ [1078]^ [609]^ 748.[13]=
+  => {1:BEETLEBROWED?+y} was {2:PROPOSED} to the {3:OTHER} side of the great {4:WATER}
+   {1} 62.[17]-+y c1 [N]: BEEF-EATER | BEEN | BEER | BEET | BEETLE | To BEETLE | *BEETLEBROWED | BEETLEHEADED | BEETLESTOCK | BEET-RADISH | BEETRAVE | BEEVES | To BEFALL
+   {2} 538.[7]-  = PROPOSED (anchor)   [model: To PROPOSE]
+   {3} 477.[24]=  = OTHER (anchor)   [model: OTHER]
+   {4} 748.[13]=  = WATER (anchor)   [model: To WATER]
+
+L11: [1078]^ [927]^ [804]^ [701]^ [313]^ [1078]^ [1030]^ [804]^ [1240]^
+  => the sale of land by the state of georgia
+
+L12: [807]^ [1295]^ y 474.[20]- [676]^ [183]^ [663]^ full [1106]^ [61]^ [183]^ [1106]^ [1078]^
+  => on [1295:natches..]+y {1:OPINION} is as [663:how..i]+full to k as to the
+   {1} 474.[20]-  = OPINION (anchor)   [model: OPINION]
+
+L13: 400.[2]- [172]^ 540.[13]= [804]^ [72]^ [1106]^ 63.[16]= [1077]^ 251.[15]- [1233]^ [1131]^
+  => {1:JUSTICE} and {2:PRUDENCE} of washington to {3:BELFRY?} that {4:EVER} it [1131:trust? that?..views?]
+   {1} 400.[2]-  = JUSTICE (anchor)   [model: JUSTICE]
+   {2} 540.[13]=  = PRUDENCE (anchor)   [model: PRUDENCE]
+   {3} 63.[16]= c2 [N]: BELCH | BELDAM | To BELEAGUER | BELEAGURER | BELFLOWER | BELFOUNDER | *BELFRY | To BELIE | BELIEF | BELIEVABLE | To BELIEVE | To BELIEVE | BELIEVER
+   {4} 251.[15]-  = EVER (anchor)   [model: EVER]
+
+L14: [229]^ 96.[13]- 2 300.[10]= 255.[17]- [664]^ [730]^ [1142]^ m [1077]^ 436.[14]= [183]^
+  => be {1:CARRY} «2» {2:GABLE?} {3:EXECUTION} i look views?+m? that {4:MEASURE} as
+   {1} 96.[13]-  = CARRY (anchor)   [model: To CARRY]
+   {2} 300.[10]= c2 [N]: GABARDINE | To GABBLE | GABBLE | GABBLER | GABEL | GABION | *GABLE | GAD | To GAD | GADDER | GADDINGLY | GADFLY | GAFF
+   {3} 255.[17]-  = EXECUTION (anchor)   [model: EXECUTION]
+   {4} 436.[14]=  = MEASURE (anchor)   [model: To MEASURE]
+
+L15: [160]^ [701]^ 394.[19]- 632.[6]= [313]^ [752]^ 105.[14]- [807]^ 522.[2]= [798]^
+  => a land {1:To JOCKEY?} {2:SPECULATED+D} by man {3:CHARACTERS} on {4:PRECEDENCE?} not
+   {1} 394.[19]- c1 [F]: To INWOOD | To INWRAP | To INWREATHE | INWROUGHT | JOB | To JOB | To JOB | JOB'S TEARS | JOBBER | JOCKEY | *To JOCKEY | JOCOSE | JOCOSELY | JOCOSENESS | JOCOSITY | JOCULAR | JOCULARITY | JOCUND | JOCUNDLY | To JOG | To JOG
+   {2} 632.[6]=  = SPECULATED+D (anchor)   [model: To SPECULATE]
+   {3} 105.[14]-  = CHARACTERS (anchor)   [model: CHARACTER]
+   {4} 522.[2]= c2 [N]: PRECARIOUSLY | PRECARIOUSNESS | PRECAUTION | To PRECAUTION | PRECEDANEOUS | To PRECEDE | *PRECEDENCE | PRECEDENCY | PRECEDENT | PRECEDENT | PRECEDENTLY | PRECENTOR | PRECEPT
+
+L16: 807M [807]^ [1077]^ [1030]^ [311]^ 251.[3]- [807]^ [23]^ [1186]^ [1191]^ 6.[4]= [1080]^
+  => «807M» on that state but {1:EVEN} on [23:..a] who will {2:ACCOMPLISH+D} their
+   {1} 251.[3]-  = EVEN (anchor)   [model: EVEN]
+   {2} 6.[4]=  = ACCOMPLISH+D (anchor)   [model: To ACCOMPLISH]
+
+L17: 439.[18]- [1142]^ 251.[3]- [1179]^ [1233]^ [265]^ 460.[1]- [229]^ 96.[13]- 2 390.[10]=
+  => {1:MERCENARY} views?? {2:EVEN} when it [265:best..both] {3:NEVER} be {4:CARRY} «2» {5:INTO}
+   {1} 439.[18]-  = MERCENARY (anchor)   [model: MERCENARY]
+   {2} 251.[3]-  = EVEN (anchor)   [model: EVEN]
+   {3} 460.[1]-  = NEVER (anchor)   [model: NEVER]
+   {4} 96.[13]-  = CARRY (anchor)   [model: To CARRY]
+   {5} 390.[10]=  = INTO (anchor)   [model: INTO]
+
+L18: 255.[17]-
+  => {1:EXECUTION}
+   {1} 255.[17]-  = EXECUTION (anchor)   [model: EXECUTION]
+
+L19: [183]^ [1106]^ 235.[5]= 442.[20]= [807]^ 543.[8]= ing [1095]^ [907]^ [664]^ [1091]^ [1077]^ [1197]^
+  => as to {1:EMEROIDS?} {2:MILLIONS} on {3:PUPIL?+ing} those right i think that with
+   {1} 235.[5]= c2 [N]: EMENDATOR | EMERALD | To EMERGE | EMERGENCE | EMERGENCY | EMERGENT | *EMEROIDS | EMERSION | EMERY | EMETIC AL | EMETICALLY | EMICATION | EMICTION
+   {2} 442.[20]=  = MILLIONS (anchor)   [model: MILLION]
+   {3} 543.[8]=+ing c2 [N]: PUNITORY | PUNK | PUNSTER | PUNY | PUNY | To PUP | *PUPIL | PUPILAGE | PUPILLARY | PUPPET | PUPPETMAN | PUPPETSHOW | PUPPY
+
+L20: [619]^ [1077]^ [1032]^ [664]^ [397]^ 249.[8]- [160]^ 477.[24]= [907]^ [777]^ 61.[18]- [1078]^
+  => half that [1032:stay..such] i could {1:ESTABLISH} a {2:OTHER} right more {3:BECOMING} the
+   {1} 249.[8]-  = ESTABLISH (anchor)   [model: To ESTABLISH]
+   {2} 477.[24]=  = OTHER (anchor)   [model: OTHER]
+   {3} 61.[18]-  = BECOMING (anchor)   [model: BECOMING]
+
+L21: 119.[14]- [804]^ [160]^ 168.[9]= [630]^ [172]^ [807]^ 56.[1]= [664]^ [177]^ [1054]^ [1077]^
+  => {1:CLOSE?} of a {2:CROWNED} head and on {3:To BARK?} i am sure that
+   {1} 119.[14]- c1 [F]: CLOISTER | To CLOISTER | CLOISTERAL | CLOISTERED | CLOISTERESS | CLOMB | To CLOOM | To CLOSE | To CLOSE | CLOSE | *CLOSE | CLOSE-BODIED | CLOSE-HANDED | CLOSELY | CLOSENESS | CLOSER | CLOSESTOOL | CLOSET | To CLOSET | CLOSURE | CLOT
+   {2} 168.[9]=  = CROWNED (anchor)   [model: To CROWN]
+   {3} 56.[1]= c2 [F]: BARELY | BARENESS | BARGAIN | To BARGAIN | BARGAINEE | BARGAINER | BARGE | BARGER | BARK | To BARK | *To BARK | BARKER | BARKY | BARLEY | BARLEYBRAKE | BARLEYCORN | BARM | BARMY | BARN | BARNACLE | BAROMETER
+
+L22: [1216]^ [1201]^ 598.[3]= [1235]^ y 474.[20]- [1049]^ [16]^ 532.[2]= 689.[4]= [397]^
+  => you would {1:SECOND} my {2:OPINION} such [16:..a] {3:PRIVATE} {4:TRANSACTION} could
+   {1} 598.[3]=  = SECOND (anchor)   [model: SECOND]
+   {2} 474.[20]-  = OPINION (anchor)   [model: OPINION]
+   {3} 532.[2]=  = PRIVATE (anchor)   [model: PRIVATE]
+   {4} 689.[4]=  = TRANSACTION (anchor)   [model: TRANSACTION]
+
+L23: 460.[1]- 194.[10]- [1078]^ 746.[3]= [361]^ [804]^ [1078]^ 726.[13]- [183]^ 629.[2]= 677.[13]-
+  => {1:NEVER} {2:DESTROY} the {3:WANTON} claim of the {4:UNION} as {5:SOVEREIGN} {6:THEREFORE}
+   {1} 460.[1]-  = NEVER (anchor)   [model: NEVER]
+   {2} 194.[10]-  = DESTROY (anchor)   [model: To DESTROY]
+   {3} 746.[3]=  = WANTON (anchor)   [model: WANTON]
+   {4} 726.[13]-  = UNION (anchor)   [model: UNION]
+   {5} 629.[2]=  = SOVEREIGN (anchor)   [model: SOVEREIGN]
+   {6} 677.[13]-  = THEREFORE (anchor)   [model: THEREFORE]
+
+L24: [1078]^ 144.[16]= [378]^ [807]^ y [229]^ [1077]^ [1078]^ [688]^ [804]^ [1231]^ 441.[31]= 520.[9]-
+  => the {1:CONSEQUENCE} could on+y be that the king of spain {2:MIGHT} {3:PRAISE}
+   {1} 144.[16]=  = CONSEQUENCE (anchor)   [model: CONSEQUENCE]
+   {2} 441.[31]=  = MIGHT (anchor)   [model: MIGHT]
+   {3} 520.[9]-  = PRAISE (anchor)   [model: PRAISE]
+
+L25: [1095]^ [701]^ [807]^ [1078]^ 587.[18]= 431.[1]= [183]^ [160]^ 115.[8]- [804]^ [1078]^ 726.[18]-
+  => those land on the {1:SAME} {2:MANNER} as a {3:CITIZEN} of the {4:UNITED+D}
+   {1} 587.[18]=  = SAME (anchor)   [model: SAME]
+   {2} 431.[1]=  = MANNER (anchor)   [model: MANNER]
+   {3} 115.[8]-  = CITIZEN (anchor)   [model: CITESS]
+   {4} 726.[18]-  = UNITED+D (anchor)   [model: UNIT]
+
+L26: [1030]^ [311]^ [798]^ [183]^ [160]^ 629.[2]= [1078]^ 385.[6]= [186]^ [83]^ [1162]^ [160]^ [746]^
+  => state but not as a {1:SOVEREIGN} the {2:INSURRECTION} at fortc was a mad
+   {1} 629.[2]=  = SOVEREIGN (anchor)   [model: SOVEREIGN]
+   {2} 385.[6]=  = INSURRECTION (anchor)   [model: INSURRECTION]
+
+L27: 436.[15]= [1085]^ 612.[10]- [1088]^ 210.[18]- [311]^ [442]^ [798]^ 89.[13]= ? [659]^ [1106]^ 96.[13]-
+  => {1:MEASURELESS?} they {2:SHOWED} their {3:DISPOSITION} but did not {4:CALCULATE} «?» how to {5:CARRY}
+   {1} 436.[15]= c2 [S]: MEASURE | To MEASURE | *MEASURELESS | MEASUREMENT | MEASURER
+   {2} 612.[10]-  = SHOWED (anchor)   [model: To SHOW]
+   {3} 210.[18]-  = DISPOSITION (anchor)   [model: DISPOSITION]
+   {4} 89.[13]=  = CALCULATE (anchor)   [model: To CALCULATE]
+   {5} 96.[13]-  = CARRY (anchor)   [model: To CARRY]
+
+L28: [1088]^ [841]^ 90.[10]= 255.[19]- [1182]^ [669]^ [1085]^ [628]^ ? [463]^ e [1201]^ 375.[20]= [229]^
+  => their plan {1:To CALM?} {2:EXECUTIVE?} which if they have «?» done+e would {3:INFALLIBLY} be
+   {1} 90.[10]= c2 [A]: CALLOW | CALLUS | CALM | CALM | *To CALM | CALMER | CALMLY | CALMNESS | CALOMEL
+   {2} 255.[19]- c1 [S]: EXECUTION | EXECUTIONER | *EXECUTIVE | EXECUTOR | EXECUTORSHIP
+   {3} 375.[20]=  = INFALLIBLY (anchor)   [model: INFALLIBLY]
+
+L29: 285.[6]= [313]^ [160]^ 603.[17]- [804]^ [170]^ [1078]^ [1176]^ con 161.[20]= [570]^ [1078]^ 726.[13]-
+  => {1:FOLLOW} by a {2:SEPARATION} of all the western «con» {3:COUNTY?} from the {4:UNION}
+   {1} 285.[6]=  = FOLLOW (anchor)   [model: To FOLLOW]
+   {2} 603.[17]-  = SEPARATION (anchor)   [model: SEPARATION]
+   {3} 161.[20]= c2 [F]: To COUNTERVAIL | COUNTERVAIL | COUNTERVIEW | To COUNTERWORK | COUNTESS | COUNTING-HOUSE | COUNTLESS | COUNTRY | COUNTRY | COUNTRYMAN | *COUNTY | COUPEE | COUPLE | To COUPLE | To COUPLE | COUPLE-BEGGAR | COUPLET | COURAGE | COURAGEOUS | COURAGEOUSLY | COURAGEOUSNESS
+   {4} 726.[13]-  = UNION (anchor)   [model: UNION]
+
+L30: [311]^ [183]^ [1233]^ 327.[20]- [664]^ [177]^ [804]^ 474.[20]- [1077]^ [1077]^ 245.[6]= [676]^
+  => but as it {1:HAPPENED} i am of {2:OPINION} that that {3:EPOCH} is
+   {1} 327.[20]-  = HAPPENED (anchor)   [model: To HAPPEN]
+   {2} 474.[20]-  = OPINION (anchor)   [model: OPINION]
+   {3} 245.[6]=  = EPOCH (anchor)   [model: EPOCH]
+
+L31: [800]^ 299.[12]= [570]^ [1163]^ 62.[30]- [664]^ [628]^ 324.[14]=
+  => now {1:FURTHER} from was {2:To BEFORTUNE?} i have {3:HAD}
+   {1} 299.[12]=  = FURTHER (anchor)   [model: FURTHER]
+   {2} 62.[30]- c1 [N]: To BEFIT | To BEFOOL | BEFORE | BEFORE | BEFOREHAND | BEFORETIME | *To BEFORTUNE | To BEFOUL | To BEFRIEND | To BEFRINGE | To BEG | To BEG | To BEGET
+   {3} 324.[14]=  = HAD (anchor)   [model: HAD]
+
+L32: 9e 78.[27]- 287.[1]= [1193]^ [1235]^ [1186]^ 8.[15]- [1235]^ [1186]^ 8.[15]- [1235]^ [804]^ 251.[6]= 114.[20]- [172]^
+  => «9e» {1:BRAD} {2:FORD} with me who {3:ACQUAINTED} me who {4:ACQUAINTED} me of {5:EVERY} {6:CIRCUMSTANCE} and
+   {1} 78.[27]-  = BRAD (anchor)   [model: BRAD]
+   {2} 287.[1]=  = FORD (anchor)   [model: FORD]
+   {3} 8.[15]-  = ACQUAINTED (anchor)   [model: To ACQUAINT]
+   {4} 8.[15]-  = ACQUAINTED (anchor)   [model: To ACQUAINT]
+   {5} 251.[6]=  = EVERY (anchor)   [model: EVERY]
+   {6} 114.[20]-  = CIRCUMSTANCE (anchor)   [model: CIRCUMSTANCE]
+
+L33: [1233]^ 600.[13]- [183]^ [669]^ [1085]^ [628]^ ? [161]^ ? [1197]^ [1222]^ y 477.[24]= [1142]^
+  => it {1:SEEMS+S} as if they have «?» [161:a..am] «?» with any {2:OTHER} views??
+   {1} 600.[13]-  = SEEMS+S (anchor)   [model: To SEEM]
+   {2} 477.[24]=  = OTHER (anchor)   [model: OTHER]

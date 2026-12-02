@@ -1,0 +1,351 @@
+page	col	entry	suffix	word	source	loc	where	note
+2	2	18		able	eval	3044-45	line2.12	
+4	1	6		absence	eval	3044-45	line2.5	
+6	2	4	+d	accomplish	eval	3044-45	line28.11	
+7	1	24		acquisition	clean2	1652		
+7	1	24		acquisition	wb	1652		
+8	1	15		acquainted	eval	3044-45	line43.6	
+9	2	14		Adieu?	wb	1652		bank marks uncertain
+9	2	14		adieu	clean2	1652		
+15	1	21		after	clean2	1652		
+15	1	21		after	wb	1652		
+22	1	21		???	wb	2877		bank marks uncertain; no reading
+23	1	15		alter	eval	3044-45	line19.4	
+29	1	29		answer	clean2	2877		
+29	1	29		answer	wb	2877		
+29	2	21		???	wb	2877		bank marks uncertain; no reading
+30	1	29		???	wb	2916		bank marks uncertain; no reading
+36	1	8		april	clean2	1652		
+44	1	28		attache	clean2	1652		
+44	1	28		attache?	wb	1652		bank marks uncertain
+46	1	21		???	wb	2877		bank marks uncertain; no reading
+47	1	21		attachment	clean2	2916		
+47	1	21		attachment	wb	2916		
+59	1	19		bearer	clean2	1652		
+59	1	19		bearer	wb	1652		
+61	1	18		becoming	eval	3044-45	line31.11	
+62	1	17	+ing	beginning	eval	3044-45	line21.1	
+62	1	30		before	eval	3044-45	line42.8	
+63	2	16		?	eval	3044-45	line25.7	plaintext unreadable
+65	2	17		better	clean2	1652		
+65	2	17		better	wb	1652		
+75	1	29		bosom	clean2	1633		
+75	1	29		bosom	clean2	1652		
+75	1	29		bosom	wb	1633		
+75	1	29		bosom	wb	1652		
+78	1	27		brad	eval	3044-45	line43.1	
+89	2	13		calculate	eval	3044-45	line38.9	
+91	1	26		can	eval	3044-45	line18.8	
+91	1	26		can	eval	3044-45	line19.3	
+91	2	26		can	eval	3044-45	line15.6	
+96	1	13		carry	eval	3044-45	line38.12	
+96	1	13	+d	carried	eval	3044-45	line26.2	
+96	1	13	+d	carried	eval	3044-45	line29.9	
+103	2	40		Chambers	wb	2916		
+103	2	40		chamber	clean2	2916		
+105	1	14		characters	eval	3044-45	line27.7	
+113	1	4		cipher	clean2	2916		
+113	1	4		cipher	wb	2916		
+114	1	20		circumstance	eval	3044-45	line43.10	
+114	1	20		civil	clean2	1652		
+114	1	20		civility	wb	1652		
+115	1	8		citizen	eval	3044-45	line36.9	
+119	1	14		dignity	eval	3044-45	line32.1	
+123	2	2		dispatch	clean2	2916		commented out in clean2
+123	2	2		dispatch	wb	2916		
+130	1	13		conquest?	clean2	2877		commented out in clean2; bank marks uncertain
+130	1	13		conquest?	wb	2877		bank marks uncertain
+133	1	8		complete	eval	3044-45	line4.10	
+139	1	8		confidence	clean2	1633		
+139	1	8		confidence	wb	1633		
+142	2	13		concerns	wb	1652		
+142	2	13		connection	clean2	1652		
+144	1	16		???	wb	2877		bank marks uncertain; no reading
+144	2	16		consequence	eval	3044-45	line35.2	
+144	2	16		consequence	eval	3044-45	line7.2	
+151	2	2		commitment?	wb	1652		bank marks uncertain
+152	1	5		correspondence	wb	1652		
+152	1	5		correspondence or conveyance	clean2	1652		commented out in clean2
+153	1	5		conveyance	eval	3044-45	line9.10	
+161	2	20		countries	eval	3044-45	line40.9	
+162	1	1		countries	eval	3044-45	line17.6	
+168	2	9		crowned	eval	3044-45	line32.4	
+179	1	25		December	wb	1633		
+179	1	25		december	clean2	1633		
+182	2	9		depend	eval	3044-45	line24.7	
+189	2	9		depend	clean2	2916		
+189	2	9		depends	wb	2916		
+189	2	14		dependence	eval	3044-45	line4.8	
+192	1	10		described	eval	3044-45	line1.7	
+192	2	10		deserve	clean2	2916		
+192	2	10		deserve	wb	2916		
+192	2	22		???	wb	1652		bank marks uncertain; no reading
+194	1	10		destroy	eval	3044-45	line34.2	
+210	1	18		disposition	eval	3044-45	line38.5	
+212	2	20		distance	eval	3044-45	line8.8	
+216	2	14		dollar	clean2	1652		
+216	2	14		dollars	wb	1652		
+225	2	27		duplicate	eval	3044-45	line14.3	
+229	2	25		effects	eval	3044-45	line7.11	
+236	2	5		employ	eval	3044-45	line30.3	
+237	1	12		enclose	clean2	1652		
+237	1	12		enclose	wb	1652		
+237	2	7		encourage	clean2	1652		
+237	2	7		encouraged	wb	1652		
+238	1	12		enclose	clean2	2916		
+238	1	12		enclosed	wb	2916		
+239	1	17		engage	clean2	1652		
+239	1	17		engaged	wb	1652		
+245	2	6		epoch	eval	3044-45	line41.11	
+249	1	8		establish	eval	3044-45	line31.6	
+250	1	1		???	wb	1652		bank marks uncertain; no reading
+250	1	11		eventful	clean2	1652		
+250	1	11		eventful?	wb	1652		bank marks uncertain
+250	1	15		???	wb	2877		bank marks uncertain; no reading
+251	1	3		?	eval	3044-45	line29.3	plaintext unreadable
+251	1	3		even	eval	3044-45	line28.6	
+251	1	15		ever	eval	3044-45	line25.9	
+251	2	6		every	clean2	2916		
+251	2	6		every	eval	3044-45	line11.3	
+251	2	6		every	eval	3044-45	line43.9	
+251	2	6		every	wb	2916		
+255	1	17		execution	eval	3044-45	line26.4	
+255	1	17		execution	eval	3044-45	line29.11	
+255	1	17		execution	eval	3044-45	line39.4	
+256	1	3		exertion	clean2	2916		
+256	1	3		exertions	wb	2916		
+259	1	12		???	wb	2916		bank marks uncertain; no reading
+259	1	12		express	clean2	2916		
+259	1	12		express	wb	2916		
+260	1	22		extensively	eval	3044-45	line13.5	
+269	1	1		favorable	eval	3044-45	line7.10	
+269	1	29		favor	clean2	2916		
+269	1	29		favor	wb	2916		
+276	1	113		confidentially	wb	2877		
+284	2	6		follow	clean2	1652		
+284	2	6		follow	wb	1652		
+285	2	6		followed	eval	3044-45	line40.1	
+286	2	14		for	clean2	2916		
+286	2	14		for	eval	3044-45	line11.6	
+286	2	14		for	eval	3044-45	line12.5	
+286	2	14		for	eval	3044-45	line8.1	
+286	2	14		for	eval	3044-45	line9.1	
+286	2	14		for	eval	3044-45	line9.8	
+286	2	14		for	wb	2916		
+287	2	1		ford	eval	3044-45	line43.2	
+290	1	5		fortune	clean2	1652		
+290	1	5		fortune	wb	1652		
+293	2	20		Friend	wb	1652		
+293	2	20		friend	clean2	1633		
+293	2	20		friend	clean2	1652		
+293	2	20		friend	wb	1633		
+294	2	20		friend	eval	3044-45	line6.6	
+294	2	20		garrison	eval	3044-45	line9.6	
+299	2	12		further	eval	3044-45	line42.2	
+305	1	3		gentleman	clean2	1652		
+305	1	3		gentleman	wb	1652		
+306	1	3		gentleman	eval	3044-45	line6.8	
+324	2	14		had	eval	3044-45	line42.11	
+325	1	16		henceforth?	wb	2877		bank marks uncertain
+325	1	17		delivered	wb	2877		
+327	1	20		happened	eval	3044-45	line41.4	
+337	2	25		high	clean2	1652		
+337	2	25		high	wb	1652		
+339	2	21		his	eval	3044-45	line5.5	
+347	1	11		however	eval	3044-45	line3.10	
+349	2	1		hurry	eval	3044-45	line11.1	
+360	1	4		impediment	clean2	2916		
+360	1	4		implement	wb	2916		
+361	1	2		important	clean2	1652		
+361	1	2		important	wb	1652		
+371	1	20		indeed	eval	3044-45	line18.6	
+371	1	21		independence	eval	3044-45	line20.7	
+375	2	1		information	clean2	1652		
+375	2	1		information	wb	1652		
+375	2	20		infallibly	eval	3044-45	line39.11	
+376	1	4		intrigue	clean2	1652		commented out in clean2
+376	1	4		intrigued	wb	1652		
+381	1	17		???	wb	2877		bank marks uncertain; no reading
+381	1	18		measurable?	wb	1652		bank marks uncertain
+385	2	6		insurrection	eval	3044-45	line37.9	
+385	2	21		intelligence	clean2	2916		
+385	2	21		intelligence	wb	2916		
+386	1	5		interesting	clean2	1652		
+386	1	5		interesting	wb	1652		
+387	2	5		interest	eval	3044-45	line17.3	
+387	2	5		interest	eval	3044-45	line18.2	
+390	2	10		into	eval	3044-45	line26.3	
+390	2	10		into	eval	3044-45	line29.10	
+390	2	10		into	eval	3044-45	line39.3	
+394	1	19		?	eval	3044-45	line27.3	plaintext unreadable
+399	2	22		just	clean2	2916		
+399	2	22		just	wb	2916		
+400	1	2		justice	eval	3044-45	line25.1	
+401	1	20		kindness	clean2	1652		
+401	1	20		kinship	wb	1652		
+402	1	24		King	wb	2916		
+402	1	24		king	clean2	2916		
+413	2	8		letter	clean2	1652		
+413	2	8		letter	wb	1652		
+417	2	16		likewise	eval	3044-45	line15.2	
+431	2	1		manner	eval	3044-45	line36.6	
+436	2	14		measure	eval	3044-45	line26.10	
+436	2	15		?	eval	3044-45	line38.1	plaintext unreadable
+439	1	18		mercenary	eval	3044-45	line29.1	
+441	2	31		might	eval	3044-45	line35.11	
+442	2	20		millions	eval	3044-45	line30.4	
+446	1	1	+ing	missing	eval	3044-45	line9.4	
+448	1	21		moment	clean2	2916		
+448	1	21		moment	wb	2916		
+455	2	16		mutual	eval	3044-45	line17.2	
+455	2	22		My	wb	2916		
+455	2	22		my	clean2	2916		
+457	1	20		???	wb	1652		bank marks uncertain; no reading
+460	1	1		never	eval	3044-45	line29.7	
+460	1	1		never	eval	3044-45	line34.1	
+460	1	11		???	wb	2916		bank marks uncertain; no reading
+460	1	27		???	wb	2877		bank marks uncertain; no reading
+461	1	1		no	clean2	1652		
+461	1	1		no	wb	1652		
+464	1	13		notice	clean2	2916		
+464	1	13		notice	wb	2916		
+465	1	20		number	eval	3044-45	line11.9	
+467	1	24	+d	obliged	eval	3044-45	line10.5	
+474	1	17		or	clean2	1652		
+474	1	17		or	wb	1652		
+474	1	20		opinion	eval	3044-45	line23.3	
+474	1	20		opinion	eval	3044-45	line33.5	
+474	1	20		opinion	eval	3044-45	line41.8	
+474	2	5		opportunity	clean2	2916		
+474	2	5		opportunity	wb	2916		
+476	1	2		orders	eval	3044-45	line4.2	
+476	1	3		orders	clean2	2916		
+476	1	3		orders	wb	2916		
+477	2	24		other	eval	3044-45	line21.6	
+477	2	24		other	eval	3044-45	line31.8	
+477	2	24		other	eval	3044-45	line44.10	
+483	1	14		packet	clean2	1652		
+483	1	14		packet	wb	1652		
+486	1	9		paper	clean2	1652		
+486	1	9		papers	wb	1652		
+500	2	28		permit	clean2	2916		
+500	2	28		permit	wb	2916		
+510	1	16		plan	clean2	1652		
+510	1	16		plan	wb	1652		
+515	2	11		political	clean2	1652		
+515	2	11		political	eval	3044-45	line16.8	
+515	2	11		political	wb	1652		
+515	2	11		political	wb	1652		
+515	2	11		political	wb	1652		
+520	1	9		praise	eval	3044-45	line35.12	
+521	1	3		???	wb	2877		bank marks uncertain; no reading
+522	2	2		?	eval	3044-45	line27.9	plaintext unreadable
+523	2	9		precursor	clean2	1652		
+523	2	9		precursor?	wb	1652		bank marks uncertain
+531	1	9		primary	eval	3044-45	line19.7	
+531	2	16		principle	eval	3044-45	line19.8	
+532	1	20		???	wb	2877		bank marks uncertain; no reading
+532	2	2		private	eval	3044-45	line33.8	
+534	1	25		produce	eval	3044-45	line7.8	
+536	1	22		property	clean2	1652		
+536	1	22		property	wb	1652		
+538	1	7		proposed	eval	3044-45	line21.3	
+539	1	11		protection	clean2	1652		
+539	1	11		protection	wb	1652		
+540	1	13		provisions	eval	3044-45	line5.2	
+540	2	13		prudence	eval	3044-45	line25.3	
+543	2	8	+ing	?	eval	3044-45	line30.6	plaintext unreadable
+543	2	15		pursuit	clean2	1652		
+543	2	15		pursuit	wb	1652		
+545	2	11		put	clean2	2916		
+545	2	11		put	wb	2916		
+546	1	16		quarter	clean2	1652		
+546	1	16		quarter?	wb	1652		bank marks uncertain
+550	2	20		Personally?	wb	1652		bank marks uncertain
+555	1	11		receipt	clean2	1652		
+555	1	11		reception	wb	1652		
+555	1	12		reasons	eval	3044-45	line16.9	
+555	1	19		reason	eval	3044-45	line17.10	
+555	1	19	+s	reasons	eval	3044-45	line12.1	
+556	1	1		???	wb	2877		bank marks uncertain; no reading
+556	1	13		receive	clean2	2916		
+556	1	13		receive	wb	2916		
+556	1	13		received	eval	3044-45	line14.10	
+556	2	9		???	wb	1652		bank marks uncertain; no reading
+557	2	1		recommend	clean2	2916		
+557	2	1		recommends	wb	2916		
+557	2	1	+ing	recommending	eval	3044-45	line6.2	
+560	2	11		reflex	eval	3044-45	line32.8	
+566	1	4		render	eval	3044-45	line3.2	
+572	1	5	+ing	resuming	eval	3044-45	line11.2	
+585	2	14		gave	eval	3044-45	line4.1	
+587	2	18		same	eval	3044-45	line17.9	
+587	2	18		same	eval	3044-45	line18.1	
+587	2	18		same	eval	3044-45	line36.5	
+595	1	18		see	eval	3044-45	line18.11	
+598	2	3		second	eval	3044-45	line33.3	
+600	1	13	+s	seems	eval	3044-45	line44.2	
+603	1	6		sentiments	eval	3044-45	line15.4	
+603	1	17		separation	eval	3044-45	line40.4	
+605	2	13		settlements	eval	3044-45	line24.1	
+612	1	10		???	wb	2916		bank marks uncertain; no reading
+612	1	10		showed	eval	3044-45	line38.3	
+626	1	11		sorry	eval	3044-45	line12.4	
+629	1	16		sorry	eval	3044-45	line2.1	
+629	2	2		sovereign	eval	3044-45	line34.10	
+629	2	2		sovereign	eval	3044-45	line37.6	
+632	2	6	+d	speculated	eval	3044-45	line27.4	
+648	1	8		???	wb	2916		bank marks uncertain; no reading
+648	1	19		stringent	eval	3044-45	line16.7	
+648	2	14		strong	clean2	1652		
+648	2	14		strongly	wb	1652		
+652	1	18		subject	clean2	2916		
+652	1	18		subject	wb	2916		
+652	1	18		subject?	wb	2916		bank marks uncertain
+654	1	2		?	eval	3044-45	line18.4	plaintext unreadable
+660	1	10		supported	eval	3044-45	line16.4	
+672	1	8		tell	eval	3044-45	line14.6	
+672	1	9		tell	clean2	2916		
+672	1	9		tell	wb	2916		
+675	1	20		than	eval	3044-45	line42.5	
+677	1	13		therefore	eval	3044-45	line34.11	
+678	2	6		this	clean2	2916		
+678	2	6		this	eval	3044-45	line10.2	
+678	2	6		this	wb	2916		
+678	2	6		this	wb	2916		
+678	2	16		This	wb	2916		
+682	1	22		timely	clean2	2916		
+682	1	22		timely	wb	2916		
+689	2	3		transact	clean2	2916		
+689	2	3		transacted	wb	2916		
+689	2	4		transaction	eval	3044-45	line33.9	
+696	1	15		true	clean2	2877		
+696	1	15		true	wb	2877		
+697	1	8		truth	clean2	1633		
+697	1	8		truth	wb	1633		
+704	2	2		vary	eval	3044-45	line15.8	
+720	1	4		undertake	clean2	2916		
+720	1	4		undertaking	wb	2916		
+724	2	12		uninformed	clean2	1652		
+724	2	12		uninformed	wb	1652		
+726	1	13		union	eval	3044-45	line34.8	
+726	1	13		union	eval	3044-45	line40.12	
+726	1	18	+d	united	eval	3044-45	line36.12	
+739	1	8		understanding?	wb	1652		bank marks uncertain
+743	2	8		us	clean2	2916		
+743	2	8		us	wb	2916		
+743	2	12		use	clean2	2916		
+743	2	12		use	wb	2916		
+746	2	3		wanton	eval	3044-45	line34.4	
+748	2	13		water	eval	3044-45	line21.11	
+751	1	10		whatsoever	clean2	2877		
+751	1	10		whatsoever	wb	2877		
+754	2	24		whose	clean2	1652		
+754	2	24		whose	wb	1652		
+762	2	11		write	clean2	1633		
+762	2	11		written	wb	1633		
+764	1	14		you	clean2	1633		
+764	1	14		you	wb	1633		
+764	2	2		yourself	clean2	1652		
+764	2	2		yourself	wb	1652		
+859	2	10		support	wb	1652		

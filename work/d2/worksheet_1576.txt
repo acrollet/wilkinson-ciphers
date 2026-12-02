@@ -1,0 +1,2 @@
+# LOC 1576: worksheet. Page numbering W (code page + 1 = key page)
+# model sheridan_e1780_m3; dictionary candidates run from pred-k to pred+k, * marks the predicted entry; class S=same column, A=adjacent, N=2-5 cols, F=far

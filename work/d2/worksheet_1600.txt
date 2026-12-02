@@ -1,0 +1,59 @@
+# LOC 1600: worksheet. Page numbering W (code page + 1 = key page)
+# model sheridan_e1780_m3; dictionary candidates run from pred-k to pred+k, * marks the predicted entry; class S=same column, A=adjacent, N=2-5 cols, F=far
+
+L1: [172]^ [1078]^ 603.[14]= [804]^ [1231]^ [1106]^ [229]^ [238]^ [807]^
+  => and the {1:SERVILE?} of spain to be [238:bear..best] on
+   {1} 603.[14]= c2 [N]: SERVANT | To SERVE | To SERVE | SERVICE | SERVICEABLE | SERVICEABLENESS | *SERVILE | SERVILELY | SERVILENESS | SERVILITY | SERVING-MAN | SERVITOR | SERVITUDE
+
+L2: [1078]^ 496.[15]= [725]^ [1197]^ [160]^ 518.[15]= [804]^ 2000
+  => the {1:PENT?} [725:line..long] with a {2:POSTERIOR?} of «2000»
+   {1} 496.[15]= c2 [F]: PENNYWORTH | PENSILE | PENSILENESS | PENSION | PENSIONARY | PENSIONARY | PENSIONER | PENSIVE | PENSIVELY | PENSIVENESS | *PENT | PENT | PENTACAPSULAR | PENTACHORD | PENTAEDROUS | PENTAGON | PENTAGONAL | PENTAMETER | PENTANGULAR | PENTAPETALOUS | PENTASTYLE
+   {2} 518.[15]= c2 [A]: To POSTDATE | POSTDILUVIAN | POSTDILUVIAN | POSTER | *POSTERIOR | POSTERIORITY | POSTERIORS | POSTERITY | POSTERN
+
+L3: 26.[4]= s 763.[20]- pom 415.[7]= 17.[8]- [1106]^ [1078]^
+  => {1:ANARCHY?+s} {2:To Y AWN?} «pom» {3:LIFELIKE?} {4:AGREEABLENESS?} to the
+   {1} 26.[4]=+s c2 [N]: ANALYZER | ANAMORPHOSIS | ANANAS | ANAPHORA | ANARCH | ANARCHIAL | *ANARCHY | ANASARCA | ANASTROPHE | ANATHEMA | ANATHEMATICAL | ANATHEMATICALLY | To ANATHEMATIZE
+   {2} 763.[20]- c1 [A]: YARELY | YARN | YARROW | YAWL | *To Y AWN | YAWN | YAWNING | YCLAD | YCLEPED
+   {3} 415.[7]= c2 [N]: LIEUTENANTSHIP | LIFE | LIFEGIVING | LIFEGUARD | LIFELESS | LIFELESSLY | *LIFELIKE | LIFESTRING | LIFETIME | LIFEWEARY | To LIFT | To LIFT | LIFT
+   {4} 17.[8]- c1 [N]: AGOOD | To AGRACE | AGRARIAN | To AGREASE | To AGREE | AGREEABLE | *AGREEABLENESS | AGREEABLY | AGREED | AGREEINGNESS | AGREEMENT | AGRICULTURE | AGRIMONY
+
+L4: 537.[6]- [204]^ [101]^ [904]^ [629]^ [229]^ 5.[2]= ? [313]^
+  => {1:PROPOSAL?} [204:both..been] baron [904:unique?..right] him be {2:To ACCOMPANY?} «?» by
+   {1} 537.[6]- c1 [S]: To PROPORTIONATE | PROPORTIONATENESS | *PROPOSAL | To PROPOSE | To PROPOSE
+   {2} 5.[2]= c2 [S]: ACCOMPANABLE | ACCOM PAN I ER | *To ACCOMPANY | ACCOMPLICE | To ACCOMPLISH
+
+L5: [44]^ [1188]^ [664]^ [628]^ [798]^ [238]^ 1.[18]= [1106]^ 598.[18]=
+  => [44:..a] [1188:who..why] i have not [238:bear..best] {1:ABLE} to {2:SEE?}
+   {1} 1.[18]=  = ABLE (anchor)   [model: ABLE]
+   {2} 598.[18]= c2 [A]: SEDULITY | SEDULOUS | SEDULOUSLY | SEDULOUSNESS | *SEE | To SEE | To SEE | SEE | SEED
+
+L6: [1077]^ 305.[3]- [783]^ dam [170]^ 562.[10]= [229]^ [639]^
+  => that {1:GENTLEMAN} must «dam» all {2:To RELAX?} be [639:hear..here]
+   {1} 305.[3]-  = GENTLEMAN (anchor)   [model: GENTLEMAN]
+   {2} 562.[10]= c2 [N]: RELATER | RELATION | RELATIVE | RELATIVE | RELATIVELY | RELATIVENESS | *To RELAX | To RELAX | RELAXATION | RELAY | To RELEASE | RELEASE | To RELEGATE
+
+L7: dam [1078]^ 526.[18]= 248.[12]- [1127]^ ? [1106]^ [1078]^
+  => «dam» the {1:PRESCIENT?} {2:To ESTEEM?} [1127:trust? that?..views?] «?» to the
+   {1} 526.[18]= c2 [A]: PRESBYTERIAN | PRESBYTERIAN | PRESBYTERY | PRESCIENCE | *PRESCIENT | To PRESCIND | PRESCINDENT | PRESCIOUS | To PRESCRIBE
+   {2} 248.[12]- c1 [S]: ESTATE | To ESTATE | *To ESTEEM | To ESTEEM | ESTEEM
+
+L8: 586.[18]= 259.[25]- [172]^ 539.[2]- ? pom dam [1078]^
+  => {1:SAME} {2:EXTENT?} and {3:To PROSTITUTE?} «?» «pom» «dam» the
+   {1} 586.[18]=  = SAME (anchor)   [model: SAME]
+   {2} 259.[25]- c1 [S]: EXTENSIVENESS | EXTENSOR | *EXTENT | To EXTENUATE | EXTENUATION
+   {3} 539.[2]- c1 [S]: PROSPICIENCE | PROSTERNATION | *To PROSTITUTE | PROSTITUTE | PROSTITUTE
+
+L9: 526.[18]= 430.[1]= 598.[15]- [1236]^ 104.[14]-
+  => {1:PRESCIENT?} {2:MANNER} {3:SECUNDINE?} [1236:me..georgia] {4:CHARACTERS}
+   {1} 526.[18]= c2 [A]: PRESBYTERIAN | PRESBYTERIAN | PRESBYTERY | PRESCIENCE | *PRESCIENT | To PRESCIND | PRESCINDENT | PRESCIOUS | To PRESCRIBE
+   {2} 430.[1]=  = MANNER (anchor)   [model: MANNER]
+   {3} 598.[15]- c1 [A]: SECULARITY | To SECULARIZE | SECULARLY | SECULARNESS | *SECUNDINE | SECURE | To SECURE | SECURELY | SECUREMENT
+   {4} 104.[14]-  = CHARACTERS (anchor)   [model: CHARACTER]
+
+L10: [172]^ [1216]^ 248.[8]- [160]^ [1047]^ [179]^ 2am [81]^
+  => and you {1:ESTABLISH} a [1047:stay..such] [179:am..am] «2am» [81:..a]
+   {1} 248.[8]-  = ESTABLISH (anchor)   [model: To ESTABLISH]
+
+L11: [1076]^ [598]^ [681]^ [1216]^ en 585.[1]- [73]^
+  => [1076:sure..that] god keep you+en {1:SAFETY?} [73:..a]
+   {1} 585.[1]- c1 [S]: SAFELY | SAFENESS | *SAFETY | SAFFRON | SAFFRON

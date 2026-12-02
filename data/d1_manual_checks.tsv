@@ -1,0 +1,38 @@
+# Manual evidence for wordbank pairs of LOC 2880 (code<TAB>finding<TAB>headword(s) read<TAB>evidence)
+# finding: exact | other-column | adjacent | different-word | untestable
+# evidence: "visual-audit" = full column hand-counted from the page image by an AI subagent; "visual-check" = column counted from the page image by the AI assistant; "ocr-definition" = both automatic row models put the same entry here, the OCR of the headword is garbled and the entry is identified from its definition
+5.[24]-	other-column	col 1 entry 24 = Acolothist; col 2 entry 24 = Active (wordbank: acting)	visual-audit
+5.[29]=	exact	Actual	visual-audit
+31.[23]-	other-column	col 1 entry 23 = Bean; col 2 entry 23 = Because	visual-audit
+31.[30]-	exact	Bearer	visual-audit
+58.[19]-	exact	Children	visual-audit
+67.[24]=	exact	Come	visual-audit
+69.[33]-	exact	Companion	visual-check
+84.[37]=	other-column	col 2 entry 37 = Courtship; col 1 entry 37 = Country	visual-audit
+133.[4]-	exact	European (wordbank: Europe)	ocr-definition
+135.[15]-	other-column	col 1 entry 15 = Exhortative; col 2 entry 15 = Expect	visual-audit
+139.[36]=	exact	Family	visual-audit
+145.[20]-	exact	Finally	visual-check
+152.[27]=	exact	Fortune (s.)	ocr-definition
+154.[34]=	exact	Friend	visual-check
+163.[28]-	exact	Glory (s.)	ocr-definition
+171.[37]-	exact	Happy	visual-check
+178.[4]=	exact	Home	visual-audit
+203.[15]-	exact	Intimate (a.)	ocr-definition
+216.[3]-	exact	Letter (s.)	visual-check
+234.[12]=	exact	Mine (pron.) (wordbank: my / mine)	visual-audit
+234.[28]-	other-column	col 1 entry 28 = Millinery; col 2 entry 28 = Minister	visual-audit
+256.[11]-	adjacent	entry 11 = Orderer; Order (s.) = entry 9, Order (v.) = entry 10 (wordbank: orders)	visual-check
+265.[7]-	exact	Part (s.) (wordbank: parts; "Parts" is entry 8)	visual-audit
+265.[32]-	different-word	Particularly (wordbank: participants; Participant is entry 21)	visual-audit
+269.[26]-	exact	Pension	ocr-definition
+276.[7]-	untestable	pp. 275-276 are missing from the scanned copy	-
+291.[5]-	other-column	col 1 entry 5 = Prohibitory; col 2 entry 5 = Promote (wordbank: promoted)	visual-audit
+324.[3]=	exact	Satisfy (wordbank: satisfied)	ocr-definition
+352.[2]=	exact	Spring (s.)	visual-audit
+366.[10]=	exact	Supreme	ocr-definition
+373.[9]-	exact	Tell (wordbank: tell / told)	visual-check
+379.[17]-	exact	Till	ocr-definition
+430.[8]-	exact	World	visual-check
+430.[8]=	exact	Would	visual-check
+432.[17]-	different-word	Yielder (wordbank: weak; a Y page)	visual-audit

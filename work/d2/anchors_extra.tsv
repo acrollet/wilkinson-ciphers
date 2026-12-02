@@ -1,0 +1,16 @@
+page	col	entry	word	suffix	class	numbering	provenance	note
+586	1	26	saint		extra	G	decode:3044 L1	"Fort Saint Ferdinand" (Gayoso's Fort San Fernando de las Barrancas, founded May 1795)
+414	2	7	letter		extra	G	decode:3044 L2,L6,L17	"received your letter in cipher" three times; LETTER has three headword entries in the Johnson/Sheridan list
+113	1	2	cipher		extra	G	decode:3044 L2	"letter in cipher"; 113.[4]- is "cipher" in the 2020 bank (CIPHER, To CIPHER, To CIPHER are entries 2-4)
+464	2	8	november		extra	W	decode:1599 L1 (code 463.[8]=)	date line "Fort Washington, November ..."
+528	2	8	preserve		extra	G	decode:3047 L30	"God preserve you"
+564	2	15	remain		extra	G	decode:3047 L30	"I remain ever your ..."
+146	2	13	constant		extra	G	decode:3047 L28	"my constant attachment for you"
+528	1	16	present		extra	W	decode:1599 L11 (code 527.[16]-)	"present circumstances"
+469	1	29	occasion		extra	W	decode:1599 L6 (code 468.[29]-)	"this important occasion"
+661	1	14	supreme		extra	W	decode:1599 L9 (code 660.[14]-)	"of the supreme judges of the state"
+398	2	9	judge		extra	W	decode:1599 L9 (code 397.[9]=)	"of the supreme judges of the state"
+744	1	15	utmost		extra	W	decode:1599 L25 (code 743.[15]-)	"recommend him to your utmost confidence"
+129	1	10	commerce		extra	G	decode:3046 L32	"a treaty of commerce"
+457	2	15	navigation		extra	G	decode:3047 L14	"the free navigation of the Mississippi"
+377	2	1	influence		extra	G	decode:3046 L30	"as far as my influence can go"

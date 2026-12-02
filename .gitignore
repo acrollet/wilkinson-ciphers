@@ -1,0 +1,36 @@
+# third-party data: fetched by the reader (see report/REPRODUCE.md)
+vendor/
+# downloaded scans and OCR (about 1.5 GB); identifiers are listed in scans/quicktest_table.tsv
+scans/*
+!scans/gb_1784/
+scans/gb_1784/*
+!scans/gb_1784/lines.tsv
+!scans/gb_1784/ocr.tsv
+!scans/gb_1784/modelA.json
+!scans/gb_1784/modelB.json
+!scans/quicktest_table.tsv
+!scans/quicktest.tsv
+!scans/quicktest2.tsv
+!scans/quicktest_d3.tsv
+!scans/pagenums.tsv
+!scans/shape.txt
+!scans/shape_halves.txt
+!scans/sheridan1797_entries.tsv
+# caches, binaries, unused sequence variants
+work/d2/seq/_cache/
+work/d2/seq/sheridan.tsv
+work/d2/seq/sheridan_sorted.tsv
+work/d2/seq/sheridan_pre97.tsv
+work/d2/seq/sheridan_e1789.tsv
+work/d2/seq/sheridan_e1780.tsv
+work/d2/seq/sheridan_e1790.tsv
+work/d2/seq/sheridan_m4.tsv
+work/d2/seq/sheridan_e1789_m4.tsv
+work/d2/seq/sheridan_e1780_m4.tsv
+work/d2/seq/sheridan_e1790_m4.tsv
+tools/ocr
+tools/pdfocr
+tools/linemodel
+*.pkl
+__pycache__/
+.DS_Store

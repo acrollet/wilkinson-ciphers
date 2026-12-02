@@ -1,0 +1,364 @@
+slope	n_const_offset	identifier	year	leaves	anchors_found	leaf_of(answer,letter,whose)	creator	title
+-0.601	2	bim_eighteenth-century_easy-spelling-dictionar_newberry-john_1764	1764	leaves=325	found=5/70	answer=None letter=None whose=None	Newberry, John.	[Easy spelling dictionary]. A spelling dictionary of the Eng
+-0.554	3	dictionaryofeng01john	1799	leaves=1142	found=50/70	answer=104 letter=74 whose=None	Johnson, Samuel, 1	A dictionary of the English language : in which the words ar
+-0.399	3	bub_gb_nCJWAAAAcAAJ	1755	leaves=1174	found=40/70	answer=131 letter=None whose=None	Johnson, Samuel	A Dictionary Of The English Language : In Which The Words ar
+-0.366	5	10582311bsb	1790	leaves=649	found=67/70	answer=170 letter=37 whose=49	Sheridan, Thomas	A complete dictionary of the English language, both with reg
+-0.346	3	bub_gb_sRRypfujoywC	1772	leaves=556	found=57/70	answer=103 letter=27 whose=None		The Complete English Dictionary Or, General Repository of th
+-0.329	4	dictionaryofengl01johnuoft	1785	leaves=1108	found=53/70	answer=140 letter=42 whose=None	Johnson, Samuel, 1	A dictionary of the English language : in which the words ar
+-0.320	5	bim_eighteenth-century_a-complete-dictionary-of_sheridan-thomas_1790_1	1790	leaves=638	found=63/70	answer=99 letter=48 whose=66	Sheridan, Thomas	A complete dictionary of the English language, both with reg
+-0.312	6	completedictiona01sheriala	1797	leaves=618	found=62/70	answer=179 letter=63 whose=68	Sheridan, Thomas, 	A complete dictionary of the English language, both with reg
+-0.299	4	acompletedictio00shergoog	1790	leaves=658	found=59/70	answer=140 letter=113 whose=76	Sheridan, Thomas, 	A complete dictionary of the English language, both with reg
+-0.293	1	bim_eighteenth-century_easy-spelling-dictionar_newbery-john_1774	1774	leaves=338	found=2/70	answer=None letter=None whose=None	Newbery, John.	[Easy spelling dictionary]. A spelling dictionary of the Eng
+-0.268	7	bim_eighteenth-century_a-dictionary-of-the-engl_johnson-samuel_1785_1_0	1785	leaves=1116	found=57/70	answer=122 letter=314 whose=None	Johnson, Samuel	A dictionary of the English language: in which the words are
+-0.243	6	generaldictionar01sher	1780	leaves=580	found=58/70	answer=125 letter=63 whose=None	Sheridan, Thomas, 	A general dictionary of the English language. : One main obj
+-0.231	3	adictionaryengl01johngoog	1805	leaves=928	found=28/70	answer=192 letter=None whose=None	Johnson, Samuel, 1	A dictionary of the English language : in which the words ar
+-0.198	7	10581997bsb	1775	leaves=641	found=58/70	answer=61 letter=556 whose=None	Ash, John	The New And Complete Dictionary Of The English Language: In 
+-0.179	6	bim_eighteenth-century_a-dictionary-of-the-engl_johnson-samuel_1799_1	1799	leaves=501	found=58/70	answer=54 letter=None whose=None	Johnson, Samuel	A dictionary of the English language; in which the words are
+-0.178	1	bim_eighteenth-century_a-spelling-dictionary-of_newbery-john_1786	1786	leaves=345	found=3/70	answer=None letter=None whose=None	Newbery, John	A spelling dictionary of the English language, on a new plan
+-0.162	3	bim_eighteenth-century_a-spelling-dictionary-of_newbery-john_1770	1770	leaves=341	found=14/70	answer=None letter=None whose=None	Newbery, John	A spelling dictionary of the English language, on a new plan
+-0.160	6	bim_eighteenth-century_the-new-and-complete-dic_ash-john_1795_1	1795	leaves=649	found=56/70	answer=64 letter=381 whose=None	Ash, John.	The new and complete dictionary of the English language. ...
+-0.157	5	bim_eighteenth-century_dictionary-of-the-engli_johnson-samuel_1770_1	1770	leaves=581	found=61/70	answer=77 letter=286 whose=None	Johnson, Samuel.	[Dictionary of the English language. Abridgments] A dictiona
+-0.125	6	bim_eighteenth-century_the-new-and-complete-dic_ash-john_1775_2	1775	leaves=595	found=70/70	answer=507 letter=561 whose=478	Ash, John	The new and complete dictionary of the English language. ...
+-0.100	6	bim_eighteenth-century_the-new-and-complete-dic_ash-john_1775_1	1775	leaves=635	found=57/70	answer=71 letter=548 whose=None	Ash, John	The new and complete dictionary of the English language. ...
+-0.064	3	10495836bsb	1755	leaves=1187	found=35/70	answer=112 letter=None whose=None	Johnson, Samuel	A Dictionary Of The English Language: In Which The Words are
+-0.060	8	bim_eighteenth-century_a-dictionary-of-the-engl_johnson-samuel_1785_1	1785	leaves=1102	found=65/70	answer=157 letter=354 whose=None	Johnson, Samuel	A dictionary of the English language: in which the words are
+-0.052	3	diccionarionuevo01connuoft	1797	leaves=750	found=47/70	answer=55 letter=11 whose=None	Connelly, Thomas; 	Diccionario nuevo y completo de las lenguas española é ingle
+-0.051	5	bim_eighteenth-century_a-dictionary-of-the-engl_johnson-samuel_1792_1_0	1792	leaves=578	found=49/70	answer=62 letter=None whose=None	Johnson, Samuel	A dictionary of the English language: in which the words are
+-0.050	5	10581998bsb	1775	leaves=607	found=70/70	answer=517 letter=569 whose=478	Ash, John	The New And Complete Dictionary Of The English Language: In 
+-0.044	6	bim_eighteenth-century_a-new-spanish-grammar-m_stevens-john_1739	1739	leaves=400	found=58/70	answer=127 letter=273 whose=None	Stevens, John.	A new Spanish grammar, more perfect than any hitherto publis
+-0.043	6	anewspanishgramm00stev	1739	leaves=414	found=61/70	answer=219 letter=228 whose=None	Stevens, John, d. 	[A new Spanish grammar : more perfect than any hitherto publ
+-0.024	4	bim_eighteenth-century_the-elements-of-reading_adams-john_1795	1795	leaves=363	found=67/70	answer=309 letter=77 whose=23	Adams, John	The elements of reading: being select and easy English lesso
+-0.004	5	bim_eighteenth-century_wattss-compleat-spellin_watts-isaac_1737	1737	leaves=292	found=56/70	answer=42 letter=148 whose=61	Watts, Isaac	Watts's compleat spelling-book, in three parts. ... 1737
+0.000	6	bim_eighteenth-century_a-dictionary-of-the-engl_johnson-samuel-lld_1755_2	1755	leaves=1161	found=65/70	answer=None letter=26 whose=1112	Johnson, Samuel, L	A dictionary of the English language: in which the words are
+0.000	7	bim_eighteenth-century_a-french-idiomatical-and_cousteil-isaac_1748	1748	leaves=326	found=59/70	answer=276 letter=208 whose=None	Cousteil, Isaac.	A French idiomatical and critical vocabulary, alphabetically
+0.000	5	bim_eighteenth-century_a-new-grammar-of-the-fre_souls-franois_1785	1785	leaves=444	found=65/70	answer=305 letter=183 whose=None	Soulès, François	A new grammar of the French language; with exercises upon th
+0.000	4	dictionaryofengl02johnuoft	1766	leaves=1108	found=54/70	answer=584 letter=359 whose=None	Johnson, Samuel, 1	A dictionary of the English language : in which the words ar
+0.000	4	bim_eighteenth-century_a-new-french-grammar-co_boyer-abel_1728	1728	leaves=490	found=45/70	answer=149 letter=129 whose=None	Boyer, Abel	A new French grammar, containing, the necessary rules for at
+0.000	3	bim_eighteenth-century_a-spelling-dictionary-of_newbery-john_1766	1766	leaves=342	found=37/70	answer=None letter=28 whose=30	Newbery, John	A spelling dictionary of the English language, on a new plan
+0.000	3	bim_eighteenth-century_a-spelling-dictionary-of_newbery-john_1760	1760	leaves=325	found=38/70	answer=None letter=24 whose=26	Newbery, John	A spelling-dictionary of the English language, on a new plan
+0.000	11	handydictionaryo00wessiala	1800	leaves=526	found=64/70	answer=294 letter=263 whose=None	Wessely, J. E., 18	Handy dictionary of the English and French languages = Dicti
+0.000	5	bim_eighteenth-century_the-new-royal-english-di_marriott-charles-rev_1780_1	1780	leaves=616	found=56/70	answer=76 letter=318 whose=None	Marriott, Charles,	The new Royal English dictionary; or complete library of gra
+0.000	4	bim_eighteenth-century_the-complete-english-spe_carter-john-teacher_1764	1764	leaves=418	found=55/70	answer=None letter=372 whose=None	Carter, John, teac	The complete English spelling dictionary, upon an entire new
+0.000	5	bim_eighteenth-century_the-elements-of-reading_adams-john_1791	1791	leaves=337	found=63/70	answer=307 letter=315 whose=169	Adams, John	The elements of reading: being select and easy English lesso
+0.000	6	bim_eighteenth-century_the-new-and-complete-dic_ash-john_1795_2	1795	leaves=601	found=70/70	answer=511 letter=567 whose=488	Ash, John.	The new and complete dictionary of the English language. ...
+0.003	6	adictionaryengl03johngoog	1766	leaves=559	found=70/70	answer=304 letter=25 whose=535	Samuel Johnson	A dictionary of the english language...: to which is prefixe
+0.005	5	bim_eighteenth-century_an-attempt-to-render-the_smith-william_1795	1795	leaves=478	found=46/70	answer=202 letter=224 whose=None	Smith, William	An attempt to render the pronunciation of the English langua
+0.006	4	americaninstruct00fish	1770	leaves=386	found=54/70	answer=24 letter=109 whose=None	Fisher, George, ac	The American instructor: or, Young man's best companion. Con
+0.009	4	bim_eighteenth-century_dictionary-abridgment_johnson-samuel-ll-d_1786_1	1786	leaves=576	found=58/70	answer=169 letter=293 whose=None	Johnson, Samuel, L	[Dictionary, Abridgment. 1786]. A dictionary of the English 
+0.013	6	bim_eighteenth-century_the-instructor-or-youn_fisher-george-accompta_1799	1799	leaves=361	found=66/70	answer=35 letter=128 whose=32	Fisher, George, ac	The instructor; or, young man's best companion, containing, 
+0.014	3	bim_eighteenth-century_newberys-spelling-dicti_newbery-john_1788	1788	leaves=321	found=67/70	answer=314 letter=311 whose=313	Newbery, John	Newbery's spelling dictionary of the English language. ... T
+0.015	6	bim_eighteenth-century_the-rational-spelling-bo_clarke-john-of-grantha_1791	1791	leaves=259	found=63/70	answer=218 letter=198 whose=None	Clarke, John, of G	The rational spelling-book: or, an easy method of initiating
+0.017	7	bim_eighteenth-century_the-english-tutor-in-tw_1747	1747	leaves=257	found=67/70	answer=101 letter=101 whose=109		The English tutor: in two parts. I. A spelling-book, ... II.
+0.019	4	bim_eighteenth-century_the-instructor-or-youn_fisher-george-accompta_1744	1744	leaves=406	found=28/70	answer=28 letter=None whose=None	Fisher, George, ac	The instructor: or, young man's best companion. Containing s
+0.024	4	bim_eighteenth-century_the-instructor-or-youn_fisher-george-accompta_1750	1750	leaves=405	found=49/70	answer=None letter=30 whose=None	Fisher, George, ac	The instructor: or, young man's best companion. Containing, 
+0.026	2	bub_gb_CBcno_xf8XEC	1766	leaves=344	found=11/70	answer=272 letter=None whose=None		A Spelling Dictionary of the English Language on a New Plan.
+0.031	4	bim_eighteenth-century_every-young-mans-compan_gordon-w_1759	1759	leaves=456	found=58/70	answer=35 letter=42 whose=None	Gordon, W.	Every young man's companion: containing directions for spell
+0.032	4	bim_eighteenth-century_a-new-spanish-grammar-m_stevens-john_1725	1725	leaves=323	found=65/70	answer=77 letter=67 whose=None	Stevens, John	A new Spanish grammar, more perfect than any hitherto publis
+0.047	5	bim_eighteenth-century_the-royal-universal-brit_farroe-d-daniel_1754_0	1754	leaves=372	found=67/70	answer=158 letter=117 whose=148	Farroe, D. (Daniel	The royal universal British grammar and vocabulary. Being a 
+0.049	4	bim_eighteenth-century_the-complete-letter-writ_1776_0	1776	leaves=289	found=47/70	answer=None letter=257 whose=256		The complete letter-writer. Containing familiar letters on t
+0.056	4	bim_eighteenth-century_the-complete-letter-writ_1768_0	1768	leaves=301	found=55/70	answer=None letter=221 whose=294		The complete letter-writer. Containing familiar letters on t
+0.063	4	royaluniversalb00farrgoog	1754	leaves=367	found=66/70	answer=94 letter=118 whose=None	Daniel Farroe	The Royal Universal British Grammar and Vocabulary: Being a 
+0.064	3	bim_eighteenth-century_a-pronouncing-and-spelli_johnston-william-ma_1764	1764	leaves=263	found=39/70	answer=None letter=172 whose=None	Johnston, William,	A pronouncing and spelling dictionary: wherein, by a new and
+0.065	4	englishexposito00bullgoog	1719	leaves=329	found=57/70	answer=None letter=280 whose=None	John Bullokar	The English expositor improv'd, revised by R. Browne
+0.066	6	bim_eighteenth-century_the-royal-universal-brit_farroe-d_1754	1754	leaves=366	found=67/70	answer=155 letter=115 whose=145	Farroe, D.	The royal universal British grammar and vocabulary. Being a 
+0.067	4	bim_eighteenth-century_a-new-grammar-of-the-fre_souls-franois_1784	1784	leaves=443	found=65/70	answer=314 letter=270 whose=None	Soulès, François	A new grammar of the French language; with exercises upon th
+0.068	5	bim_eighteenth-century_english-etymology-or-a_lemon-george-william_1783	1783	leaves=692	found=70/70	answer=612 letter=471 whose=574	Lemon, George Will	English etymology; or, a derivative dictionary of the Englis
+0.077	8	bim_eighteenth-century_the-complete-vocabulary-_1785	1785	leaves=398	found=68/70	answer=241 letter=334 whose=360		The complete vocabulary in English and French, and in French
+0.080	5	bim_eighteenth-century_the-royal-universal-brit_farroe-d-daniel_1754	1754	leaves=372	found=67/70	answer=123 letter=117 whose=147	Farroe, D. (Daniel	The royal universal British grammar and vocabulary. Being a 
+0.100	3	bim_eighteenth-century_a-spelling-dictionary-of_newbery-john_1757	1757	leaves=331	found=19/70	answer=None letter=None whose=None	Newbery, John	A spelling-dictionary of the English language, on a new plan
+0.133	8	bim_eighteenth-century_a-dictionary-of-the-engl_johnson-samuel_1786_1	1786	leaves=1033	found=61/70	answer=124 letter=559 whose=None	Johnson, Samuel	A dictionary of the English language: in which the words are
+0.142	11	proprietyascerta00elph	1787	leaves=712	found=64/70	answer=575 letter=540 whose=569	Elphinston, James,	Propriety ascertained in her picture; or, Inglish speech and
+0.177	4	bim_eighteenth-century_an-accurate-new-spelling_fisher-a-anne_1788	1788	leaves=423	found=70/70	answer=210 letter=397 whose=192	Fisher, A. (Anne)	An accurate new spelling dictionary, and expositor of the En
+0.178	4	bim_eighteenth-century_the-instructor-or-youn_fisher-george-accompta_1789	1789	leaves=385	found=45/70	answer=None letter=86 whose=None	Fisher, George, ac	The instructor: or, young man's best companion. Containing, 
+0.198	4	bim_eighteenth-century_the-new-pocket-dictionar_nugent-thomas_1781_2	1781	leaves=317	found=70/70	answer=292 letter=139 whose=268	Nugent, Thomas	The new pocket dictionary of the French and English language
+0.217	4	bim_eighteenth-century_cockers-english-diction_cocker-edward_1704	1704	leaves=296	found=67/70	answer=21 letter=160 whose=190	Cocker, Edward	Cocker's English dictionary: interpreting the most refined a
+0.239	7	englishetymolog00lemogoog	1783	leaves=663	found=70/70	answer=597 letter=312 whose=551	Lemon, George Will	English etymology : or, a derivative dictionary of the Engli
+0.259	1	anewpocketbookf00gragoog	1757	leaves=257	found=2/70	answer=24 letter=None whose=None	James Buchanan (gr	A new pocket-book for young gentlemen and ladies: or, A spel
+0.260	6	newpocketdictio00nugegoog	1807	leaves=480	found=70/70	answer=78 letter=358 whose=457	Thomas Nugent	The new pocket-dictionary of the French and English language
+0.268	5	11280925bsb	1797	leaves=521	found=70/70	answer=208 letter=395 whose=393	Nugent, Thomas	Nouveau dictionnaire-portatif des langues françoise et anglo
+0.271	4	bim_eighteenth-century_the-english-expositor-im_j-b-john-bullokar_1719	1719	leaves=345	found=63/70	answer=30 letter=290 whose=None	J. B. (John Bullok	The English expositor improv'd: being a complete dictionary,
+0.280	3	bim_eighteenth-century_a-new-pocket-book-for-yo_buchanan-james_1757	1757	leaves=257	found=16/70	answer=None letter=None whose=None	Buchanan, James	A new pocket-book for young gentlemen and ladies: or, a spel
+0.291	3	bim_eighteenth-century_a-new-english-dictionary_kersey-john-the-younge_1772	1772	leaves=322	found=69/70	answer=20 letter=225 whose=310	Kersey, John, the 	A new English dictionary: or, a compleat collection of the m
+0.295	3	bub_gb_1He4RA4E6gwC	1737	leaves=258	found=66/70	answer=205 letter=126 whose=247	Thomas Dyche	The Spelling Dictionary Or, a Collection of All the Common W
+0.299	3	ageneralandcomp00unkngoog	1785	leaves=281	found=70/70	answer=30 letter=148 whose=261		A General and Complete Dictionary of the English Language: T
+0.300	4	bim_eighteenth-century_a-new-pocket-dictionary-_nugent-thomas_1767	1767	leaves=472	found=67/70	answer=241 letter=346 whose=462	Nugent, Thomas	A new pocket dictionary of the French and English languages.
+0.306	8	apronouncingand00johngoog	1772	leaves=349	found=62/70	answer=None letter=207 whose=294	WILLIAM JOHNFTON.	A PRONOUNCING AND SPELLING DICTIONARY.
+0.307	11	proprietyascert00elphgoog	1787	leaves=312	found=43/70	answer=None letter=200 whose=None	James Elphinston	Propriety Ascertained in Her Picture; Or, Inglish Speech and
+0.314	5	11280142bsb	1707	leaves=335	found=67/70	answer=34 letter=283 whose=295	Bullokar, John	The english expositor improv'd: being a complete dictionary,
+0.315	3	bim_eighteenth-century_johnsons-dictionary-of-_1797	1797	leaves=291	found=69/70	answer=134 letter=131 whose=247		Johnson's dictionary of the English language in miniature. .
+0.316	4	bim_eighteenth-century_newberys-spelling-dicti_newbery-john_1800	1800	leaves=321	found=69/70	answer=69 letter=246 whose=293	Newbery, John	Newbery's spelling dictionary of the English language, ... T
+0.318	4	bim_eighteenth-century_the-english-expositor-im_j-b-john-bullokar_1707	1707	leaves=332	found=67/70	answer=30 letter=155 whose=262	J. B. (John Bullok	The English expositor improv'd: being a complete dictionary,
+0.321	3	johnsonsdictiona00jo	1810	leaves=288	found=70/70	answer=140 letter=138 whose=252	Johnson, Samuel, 1	Johnson's dictionary of the English language, in miniature
+0.322	3	bim_eighteenth-century_johnsons-dictionary-of_1799	1799	leaves=289	found=70/70	answer=132 letter=131 whose=245		[Johnson's dictionary of the English language in miniature.]
+0.326	3	bim_eighteenth-century_the-new-pocket-dictionar_nugent-thomas_1781_1	1781	leaves=269	found=65/70	answer=19 letter=158 whose=None	Nugent, Thomas	The new pocket dictionary of the French and English language
+0.333	3	bim_eighteenth-century_the-new-and-complete-spe_fenning-daniel_1773	1773	leaves=303	found=70/70	answer=33 letter=133 whose=279	Fenning, Daniel	The new and complete spelling dictionary, and sure guide to 
+0.333	5	bim_eighteenth-century_the-new-pocket-dictionar_nugent-thomas_1774	1774	leaves=566	found=70/70	answer=398 letter=270 whose=520	Nugent, Thomas	The new pocket dictionary of the French and English language
+0.339	3	bim_eighteenth-century_a-spelling-dictionary-of_newbery-john_1792	1792	leaves=333	found=70/70	answer=66 letter=197 whose=311	Newbery, John	A spelling dictionary of the English language, on a new plan
+0.340	4	johnsonsdiction01johngoog	1798	leaves=314	found=70/70	answer=22 letter=151 whose=264	Samuel Johnson	Johnson's Dictionary of the English language, in miniature [
+0.345	3	bim_eighteenth-century_a-spelling-dictionary-of_newbury-john_1716	1716	leaves=276	found=7/70	answer=None letter=None whose=270	Newbury, John.	A spelling-dictionary of the English language, on a new plan
+0.357	3	bim_eighteenth-century_the-new-and-complete-spe_fenning-daniel_1767	1767	leaves=345	found=70/70	answer=47 letter=175 whose=327	Fenning, Daniel	The new and complete spelling dictionary, and sure guide to 
+0.367	2	bim_eighteenth-century_the-royal-spelling-dicti_green-thomas_1765	1765	leaves=341	found=19/70	answer=53 letter=278 whose=325	Green, Thomas	The royal spelling dictionary of the English language, on a 
+0.371	3	bim_eighteenth-century_newberys-new-spelling-d_newbery-john_1792	1792	leaves=328	found=69/70	answer=38 letter=177 whose=313	Newbery, John	Newbery's new spelling dictionary of the English language. .
+0.377	3	bim_eighteenth-century_a-dictionary-spanish-an_giral-del-pino-hiplito_1763_	1763	leaves=272	found=69/70	answer=21 letter=182 whose=268	Giral del Pino, Hi	A dictionary, Spanish and English, and English and Spanish: 
+0.378	7	bim_eighteenth-century_a-dictionary-of-the-engl_johnson-samuel_1773_1	1773	leaves=574	found=61/70	answer=69 letter=58 whose=None	Johnson, Samuel	A dictionary of the English language: in which the words are
+0.382	3	bim_eighteenth-century_a-dictionary-spanish-an_baretti-giuseppe-marco-_1778	1778	leaves=281	found=69/70	answer=21 letter=188 whose=275	Baretti, Giuseppe 	A dictionary, Spanish and English, and English and Spanish: 
+0.383	4	bim_eighteenth-century_the-new-english-and-fren_nugent-thomas_1797_2	1797	leaves=281	found=65/70	answer=12 letter=156 whose=None	Nugent, Thomas	The new English and French pocket-dictionary. Carefully comp
+0.385	4	bim_eighteenth-century_a-general-dictionary-of-_perry-william-lecturer_1795	1795	leaves=360	found=70/70	answer=37 letter=253 whose=326	Perry, William, le	A general dictionary of the English language; to which is pr
+0.392	4	newpocketdiction1781nuge	1781	leaves=660	found=69/70	answer=472 letter=321 whose=604	Nugent, Thomas, 17	The new pocket dictionary of the French and English language
+0.393	5	bim_eighteenth-century_the-royal-pocket-diction_tocquot-j-f_1795	1795	leaves=534	found=69/70	answer=29 letter=370 whose=518	Tocquot, J. F.	The royal pocket dictionary, French and English, and English
+0.393	3	bim_eighteenth-century_a-new-english-dictionary_kersey-john-the-younge_1713	1713	leaves=324	found=60/70	answer=17 letter=143 whose=300	Kersey, John, The 	A new English dictionary; or, a compleat collection of the m
+0.395	3	bim_eighteenth-century_a-new-english-dictionary_kersey-john_1731	1731	leaves=321	found=67/70	answer=15 letter=143 whose=300	Kersey, John	A new English dictionary: or, a compleat collection of the m
+0.399	4	newpocketdictio02nugegoog	1781	leaves=657	found=69/70	answer=323 letter=321 whose=604	Nugent, Thomas, 17	The new pocket dictionary of the French and English language
+0.399	3	bim_eighteenth-century_cockers-english-diction_cocker-edward_1715	1715	leaves=288	found=41/70	answer=17 letter=None whose=None	Cocker, Edward	Cocker's English dictionary, containing, an explanation of t
+0.407	7	ageneraldiction00perrgoog	1795	leaves=383	found=70/70	answer=51 letter=125 whose=345	William Perry	A general dictionary of the English language; to which is pr
+0.410	3	bim_eighteenth-century_a-new-english-dictionary_kersey-john_1739	1739	leaves=330	found=66/70	answer=20 letter=149 whose=310	Kersey, John	A new English dictionary: or, a compleat collection of the m
+0.416	3	bim_eighteenth-century_cockers-english-diction_cocker-edward_1724	1724	leaves=293	found=43/70	answer=19 letter=None whose=None	Cocker, Edward	Cocker's English dictionary, containing an explanation of th
+0.423	5	bim_eighteenth-century_an-explanatory-pronounci_tardy-abb_1799	1799	leaves=365	found=65/70	answer=47 letter=224 whose=None	Tardy, abbé	An explanatory pronouncing dictionary of the French language
+0.426	5	bim_eighteenth-century_a-dictionary-spanish-an_baretti-giuseppe-marco-_1778	1778	leaves=362	found=70/70	answer=33 letter=234 whose=355	Baretti, Giuseppe 	A dictionary, Spanish and English, and English and Spanish: 
+0.439	4	bim_eighteenth-century_an-orthographical-dictio_bailey-n-nathan_1727	1727	leaves=359	found=67/70	answer=20 letter=180 whose=349	Bailey, N. (Nathan	An orthographical dictionary, shewing both the orthography a
+0.456	9	universaletymolo02bailuoft	1737	leaves=904	found=70/70	answer=835 letter=665 whose=858	Bailey, N. (Nathan	An universal etymological English dictionary, containing an 
+0.463	4	bim_eighteenth-century_the-new-pocket-dictionar_nugent-thomas_1799	1799	leaves=740	found=70/70	answer=370 letter=463 whose=528	Nugent, Thomas	The new pocket dictionary of the French and English language
+0.467	5	bim_eighteenth-century_a-dictionary-spanish-an_baretti-giuseppe-marco-_1794	1794	leaves=677	found=70/70	answer=210 letter=571 whose=514	Baretti, Giuseppe 	A dictionary, Spanish and English, and English and Spanish: 
+0.471	4	bim_eighteenth-century_nouveau-dictionnaire-fra_porny-mr_1763	1763	leaves=353	found=70/70	answer=16 letter=193 whose=349	Porny, Mr.	Nouveau dictionnaire François & Anglois, contenant la signif
+0.473	4	bim_eighteenth-century_a-dictionary-of-the-engl_1794_0	1794	leaves=435	found=70/70	answer=234 letter=240 whose=417		A dictionary of the English language, both with regard to so
+0.474	5	bim_eighteenth-century_chambauds-dictionary-f_chambaud-lewis_1797	1797	leaves=709	found=70/70	answer=177 letter=500 whose=688	Chambaud, Lewis	Chambaud's dictionary, French and English and English and Fr
+0.480	5	bim_eighteenth-century_dictionnaire-portatif-f_perrin-jean-baptiste_1797	1797	leaves=711	found=70/70	answer=179 letter=501 whose=692	Perrin, Jean Bapti	Dictionnaire portatif, françois-anglois, anglois-françois, e
+0.492	3	dictionaryofengl01john	1756	leaves=584	found=40/70	answer=73 letter=None whose=None	Johnson, Samuel, 1	A Dictionary of the English language : in which the words ar
+0.515	4	bim_eighteenth-century_a-new-english-dictionar_defoe-benjamin-norton_1741	1741	leaves=390	found=70/70	answer=16 letter=198 whose=381	Defoe, Benjamin No	[A new English dictionary]. A new dictionary of all such Eng
+0.516	4	bim_eighteenth-century_a-new-english-dictionar_defoe-benjamin-norton_1735	1735	leaves=388	found=70/70	answer=16 letter=198 whose=379	Defoe, Benjamin No	[A new English dictionary]. A compleat English dictionary. C
+0.517	4	bim_eighteenth-century_a-new-english-dictionary_defoe-b-n_1737	1737	leaves=389	found=70/70	answer=14 letter=194 whose=379	Defoe, B. N.	A new English dictionary, containing a large and almost comp
+0.521	4	bim_eighteenth-century_a-new-english-dictionary_defoe-b-n-benjamin-n_1735	1735	leaves=388	found=70/70	answer=16 letter=196 whose=379	Defoe, B. N. (Benj	A new English dictionary, containing a collection of words i
+0.522	4	bim_eighteenth-century_a-pocket-dictionary-or-c_1753	1753	leaves=402	found=67/70	answer=24 letter=195 whose=391		A pocket dictionary or complete English expositor: ... To wh
+0.532	10	bim_eighteenth-century_the-new-universal-etymol_bailey-n_1760	1760	leaves=717	found=70/70	answer=61 letter=506 whose=689	Bailey, N.	The new universal etymological English dictionary: ... To wh
+0.537	5	bim_eighteenth-century_the-royal-dictionary-abr_boyer-abel_1715_1	1715	leaves=441	found=69/70	answer=47 letter=280 whose=438	Boyer, Abel	The royal dictionary abridged. In two parts. I. French and E
+0.540	4	bim_eighteenth-century_chambauds-dictionary-f_chambaud-lewis_1787	1787	leaves=699	found=70/70	answer=178 letter=344 whose=683	Chambaud, Lewis	Chambaud's dictionary, French and English and English and Fr
+0.543	4	bim_eighteenth-century_boyers-royal-dictionary_boyer-abel_1777_1	1777	leaves=437	found=65/70	answer=46 letter=276 whose=None	Boyer, Abel.	Boyer's Royal dictionary abridged. In two parts. I. French a
+0.544	4	bim_eighteenth-century_the-new-english-and-fren_nugent-thomas_1797_1	1797	leaves=457	found=70/70	answer=62 letter=250 whose=245	Nugent, Thomas	The new English and French pocket-dictionary. Carefully comp
+0.544	6	11280377bsb	1781	leaves=513	found=68/70	answer=252 letter=358 whose=442	Entick, John	The new spelling dictionary: teaching to write and pronounce
+0.551	6	bim_eighteenth-century_the-royal-dictionary-abr_boyer-abel_1764	1764	leaves=451	found=69/70	answer=40 letter=281 whose=448	Boyer, Abel	The royal dictionary abridged. In two parts. ... Containing 
+0.555	5	11173796bsb	1784	leaves=1187	found=68/70	answer=136 letter=328 whose=749	Johnson, Samuel	A Dictionary Of The English Language: In Which The Words are
+0.556	5	dictionaryspanis01bareuoft	1807	leaves=514	found=70/70	answer=55 letter=333 whose=495	Baretti, Giuseppe 	A dictionary, Spanish and English, and English and Spanish, 
+0.557	6	bim_eighteenth-century_a-dictionary-of-the-engl_johnson-samuel_1798_2	1798	leaves=1089	found=63/70	answer=None letter=42 whose=1045	Johnson, Samuel	A dictionary of the English language: in which the words are
+0.558	4	dictionaryspanis00girauoft	1763	leaves=796	found=70/70	answer=57 letter=496 whose=779	Giral del Pino, Hi	A dictionary, Spanish and English, and English and Spanish: 
+0.563	5	bim_eighteenth-century_a-new-dictionary-in-fre_fox-henry_1769	1769	leaves=467	found=70/70	answer=20 letter=285 whose=462	Fox, Henry	A new dictionary, in French and English: containing all the 
+0.563	5	10582072bsb	1790	leaves=537	found=70/70	answer=482 letter=254 whose=255	Entick, John	New spelling dictionary ...
+0.566	8	bim_eighteenth-century_lingu-britannic-vera-p_buchanan-james_1757	1757	leaves=508	found=66/70	answer=57 letter=236 whose=468	Buchanan, James	Linguæ Britannicæ vera pronunciatio: or, a new English dicti
+0.570	6	bim_eighteenth-century_the-royal-standard-engli_perry-william-lecturer_1775	1775	leaves=490	found=69/70	answer=77 letter=263 whose=478	Perry, William, le	The royal standard English dictionary: in which the words ar
+0.570	6	bim_eighteenth-century_a-dictionary-of-the-engl_johnson-samuel_1785_2_0	1785	leaves=1098	found=57/70	answer=None letter=32 whose=1052	Johnson, Samuel	A dictionary of the English language: in which the words are
+0.571	4	bim_eighteenth-century_a-pocket-dictionary-or-_1765	1765	leaves=455	found=68/70	answer=32 letter=297 whose=446		A pocket dictionary; or, complete English expositor: shewing
+0.572	5	adictionaryspan00baregoog	1809	leaves=525	found=70/70	answer=57 letter=348 whose=510	Baretti, Giuseppe,	A Dictionary, Spanish and English, and English and Spanish :
+0.573	4	bim_eighteenth-century_a-dictionary-spanish-an_giral-del-pino-hiplito_1763_	1763	leaves=479	found=70/70	answer=44 letter=296 whose=470	Giral del Pino, Hi	A dictionary, Spanish and English, and English and Spanish: 
+0.577	8	bub_gb_-m7fO7iEVx8C	1758	leaves=456	found=70/70	answer=34 letter=293 whose=441		A Pocket Dictionary; Or Complete English Expositor Shewing R
+0.583	7	dictionnaireroy00boyegoog	1783	leaves=480	found=70/70	answer=59 letter=310 whose=475	Abel Boyer	Dictionnaire royal françois-anglois et anglois-françois, en 
+0.592	8	bim_eighteenth-century_a-new-spanish-and-englis_stevens-john_1706	1706	leaves=599	found=70/70	answer=47 letter=252 whose=522	Stevens, John	A new Spanish and English dictionary: collected from the bes
+0.595	3	bim_eighteenth-century_a-spelling-dictionary-of_newbery-john_1755	1755	leaves=316	found=8/70	answer=None letter=None whose=25	Newbery, John	A spelling-dictionary of the English language, on a new plan
+0.596	5	lawdictionar_jaco_1797_02	1797	leaves=895	found=64/70	answer=None letter=191 whose=857	Jacob, Giles, 1686	The law-dictionary : explaining the rise, progress, and pres
+0.602	8	englishandwelch00conggoog	1737	leaves=497	found=66/70	answer=32 letter=251 whose=480	John Roderick, Joh	The English and Welch Dictionary: Or, the English Before the
+0.608	5	bim_eighteenth-century_a-dictionary-spanish-an_baretti-giuseppe-marco-_1800	1800	leaves=697	found=70/70	answer=50 letter=591 whose=530	Baretti, Giuseppe 	A dictionary, Spanish and English, and English and Spanish: 
+0.608	9	bub_gb_rSXTdZl9SzMC	1768	leaves=500	found=70/70	answer=53 letter=319 whose=488		Dictionnaire royal francois anglois et angloisfrancois, en a
+0.612	8	bim_eighteenth-century_the-royal-dictionary-abr_boyer-abel_1767	1767	leaves=1041	found=70/70	answer=52 letter=791 whose=741	Boyer, Abel	The Royal Dictionary Abridged in two parts. l. French and En
+0.621	5	diccionarioespa00baregoog	1786	leaves=454	found=68/70	answer=42 letter=317 whose=443	Giuseppe Marco Ant	Diccionario español e ingles,: Conteniente la significacion 
+0.633	8	b30538798_0002	1721	leaves=976	found=70/70	answer=334 letter=269 whose=783		An universal etymological English dictionary : comprehending
+0.639	7	bim_eighteenth-century_a-critical-pronouncing-d_walker-john_1791	1791	leaves=577	found=70/70	answer=105 letter=338 whose=566	Walker, John	A critical pronouncing dictionary and expositor of the Engli
+0.641	4	acriticalpronou00conggoog	1791	leaves=589	found=70/70	answer=114 letter=23 whose=574	Walker, John, 1732	A critical pronouncing dictionary and expositor of the Engli
+0.643	6	bim_eighteenth-century_the-royal-standard-engli_perry-william-lecturer_1793	1793	leaves=608	found=70/70	answer=104 letter=332 whose=559	Perry, William, le	The royal standard English dictionary; in which the words ar
+0.647	10	bim_eighteenth-century_the-new-universal-etymol_bailey-n-nathan_1775	1775	leaves=707	found=70/70	answer=353 letter=499 whose=681	Bailey, N. (Nathan	The new universal etymological English dictionary: ... To wh
+0.648	4	bim_eighteenth-century_a-dictionary-of-the-engl_johnson-samuel_1756_1	1756	leaves=577	found=55/70	answer=56 letter=452 whose=None	Johnson, Samuel	A dictionary of the English language: in which the words are
+0.651	4	bim_eighteenth-century_the-union-dictionary-co_browne-thomas-lld_1800	1800	leaves=521	found=68/70	answer=40 letter=274 whose=512	Browne, Thomas, LL	The union dictionary, containing all that is truly useful in
+0.661	4	uniondictionaryc00brow	1810	leaves=544	found=70/70	answer=49 letter=292 whose=528	Browne, Thomas, fl	The union dictionary; containing all that is truly useful in
+0.662	9	bim_eighteenth-century_dictionarium-domesticum-_bailey-n_1736	1736	leaves=614	found=67/70	answer=35 letter=69 whose=563	Bailey, N.	Dictionarium Domesticum, being a new and compleat household 
+0.664	5	bim_eighteenth-century_dictionnaire-royal-fran_boyer-abel_1752	1752	leaves=541	found=70/70	answer=46 letter=297 whose=536	Boyer, Abel	Dictionnaire royal, françois-anglois et anglois-françois; ..
+0.666	6	b30414763_0001	1752	leaves=554	found=70/70	answer=53 letter=304 whose=543	Boyer, Abel, 1667-	Dictionnaire royal, françois-anglois et anglois-françois
+0.667	9	bim_eighteenth-century_the-new-universal-etymol_bailey-n-nathan_1776	1776	leaves=703	found=70/70	answer=35 letter=496 whose=679	Bailey, N. (Nathan	The new universal etymological English dictionary: ... To wh
+0.669	6	bim_eighteenth-century_a-critical-pronouncing-d_walker-john_1797	1797	leaves=600	found=70/70	answer=108 letter=348 whose=588	Walker, John	A critical pronouncing dictionary and expositor of the Engli
+0.671	8	lawdictionar_jaco_1797_01	1797	leaves=718	found=60/70	answer=106 letter=597 whose=None	Jacob, Giles, 1686	The law-dictionary : explaining the rise, progress, and pres
+0.674	5	bim_eighteenth-century_diccionario-espaol-e-in_baretti-giuseppe-marco-_1786	1786	leaves=495	found=70/70	answer=36 letter=336 whose=489	Baretti, Giuseppe 	Diccionario español e ingles, conteniente la significacion y
+0.674	9	bim_eighteenth-century_the-new-universal-englis_bailey-n-nathan_1759	1759	leaves=700	found=70/70	answer=35 letter=493 whose=675	Bailey, N. (Nathan	The new universal English dictionary ... To which is added, 
+0.678	8	newuniversaleng00bailgoog	1760	leaves=681	found=70/70	answer=27 letter=659 whose=652	Nathan Bailey	The new universal English dictionary. Buchanan
+0.682	9	newdictionaryspa00stev	1726	leaves=834	found=70/70	answer=55 letter=386 whose=637	Stevens, John, d. 	A new dictionary, Spanish and English, and English and Spani
+0.686	5	bim_eighteenth-century_a-dictionary-of-the-engl_johnson-samuel_1778_1	1778	leaves=576	found=54/70	answer=55 letter=454 whose=None	Johnson, Samuel	A dictionary of the English language: in which the words are
+0.688	6	bim_eighteenth-century_boyers-royal-dictionary_boyer-abel_1786	1786	leaves=917	found=70/70	answer=423 letter=686 whose=907	Boyer, Abel	Boyer's Royal dictionary abridged. In two parts, I. French a
+0.691	9	bim_eighteenth-century_a-new-dictionary-spanis_stevens-john_1726	1726	leaves=816	found=70/70	answer=61 letter=554 whose=629	Stevens, John	A new dictionary, Spanish and English, and English and Spani
+0.691	7	royaldictionary00boyegoog	1756	leaves=590	found=70/70	answer=36 letter=174 whose=580	Abel Boyer	The royal dictionary. French and English. English and French
+0.694	8	royaldictionarya00boye	1728	leaves=1026	found=70/70	answer=482 letter=786 whose=451	Boyer, Abel, 1667-	The royal dictionary abridged : in two parts: I. French and 
+0.695	5	acriticalpronou06walkgoog	1806	leaves=630	found=69/70	answer=116 letter=361 whose=612	Walker, John, 1732	A critical pronouncing dictionary and expositor of the Engli
+0.704	8	bim_eighteenth-century_le-dictionnaire-royal-fr_boyer-abel_1759_1	1759	leaves=578	found=70/70	answer=58 letter=318 whose=573	Boyer, Abel	Le dictionnaire royal françois-anglois et anglois-françois; 
+0.704	9	10711896bsb	1797	leaves=975	found=69/70	answer=453 letter=723 whose=946	Boyer, Abel	The royal dictionary abridged: In 2 parts ; 1. French and En
+0.705	6	bim_eighteenth-century_the-royal-dictionary-fr_boyer-abel_1748	1748	leaves=1197	found=70/70	answer=1056 letter=892 whose=1178	Boyer, Abel	The royal dictionary, French and English, and English and Fr
+0.712	8	bim_eighteenth-century_royal-dictionary-abrid_boyer-abel_1720	1720	leaves=1001	found=70/70	answer=455 letter=764 whose=990	Boyer, Abel	[Royal Dictionary. Abridgement]. The Royal Dictionary Abridg
+0.715	7	10522987bsb	1756	leaves=601	found=70/70	answer=35 letter=173 whose=591	Boyer, Abel	Le Dictionnaire Royal François-Anglois Et Anglois-François: 
+0.716	7	bim_eighteenth-century_dictionnaire-royal-fran_boyer-abel_1756_1	1756	leaves=592	found=70/70	answer=29 letter=167 whose=585	Boyer, Abel	Dictionnaire royal, françois-anglois et anglois-françois, ti
+0.718	9	bim_eighteenth-century_the-standard-french-and-_perry-william-lecturer_1795	1795	leaves=746	found=70/70	answer=205 letter=215 whose=732	Perry, William, le	The standard French and English pronouncing dictionary; in t
+0.718	7	bub_gb_0rF9XND0A18C	1761	leaves=1030	found=70/70	answer=480 letter=780 whose=733	A. Boyer	The Royal Dictionary Abridged
+0.719	5	bim_eighteenth-century_the-royal-dictionary-abr_boyer-abel_1771	1771	leaves=997	found=67/70	answer=48 letter=747 whose=984	Boyer, Abel	The royal dictionary abridged. In two parts. I. French and E
+0.722	5	11925164bsb	1789	leaves=695	found=70/70	answer=676 letter=377 whose=644	Sheridan, Thomas	A complete dictionary of the English language, both with reg
+0.722	7	diccionarioespa01baregoog	1786	leaves=640	found=70/70	answer=67 letter=420 whose=524	Baretti, Giusseppe	Diccionario español ingles : conteniente la significacion y
+0.723	8	10523013bsb	1810	leaves=629	found=68/70	answer=106 letter=364 whose=623	Walker, John	A critical pronouncing Dictionary and Expositor of the Engli
+0.726	5	bim_eighteenth-century_le-dictionnaire-royal-fr_boyer-abel_1773_1	1773	leaves=597	found=70/70	answer=25 letter=336 whose=591	Boyer, Abel	Le dictionnaire royal françois-anglois et anglois-françois; 
+0.727	10	bim_eighteenth-century_the-royal-dictionary-abr_boyer-abel_1708	1708	leaves=993	found=67/70	answer=48 letter=757 whose=983	Boyer, Abel	The royal dictionary abridged. In two parts. I. French and E
+0.734	6	bim_eighteenth-century_a-new-french-dictionary-_deletanville-thomas_1794	1794	leaves=982	found=70/70	answer=438 letter=714 whose=966	Deletanville, Thom	A new French dictionary, in two parts: the first, French and
+0.734	8	bim_eighteenth-century_the-royal-dictionary-abr_boyer-abel_1755	1755	leaves=1018	found=70/70	answer=48 letter=781 whose=1007	Boyer, Abel.	The royal dictionary abridged. In two parts. ... By Mr A. Bo
+0.736	8	10582020bsb	1728	leaves=1019	found=68/70	answer=54 letter=781 whose=None	Boyer, Abel	The royal dictionary abridged: in 2 parts ; I. French and En
+0.738	9	bim_eighteenth-century_the-royal-dictionary-abr_boyer-abel_1738	1738	leaves=1021	found=70/70	answer=51 letter=774 whose=1010	Boyer, Abel	The royal dictionary abridged. In two parts. ... The sixth e
+0.740	6	bim_eighteenth-century_le-dictionnaire-royal-fr_boyer-abel_1783_1	1783	leaves=608	found=70/70	answer=49 letter=345 whose=602	Boyer, Abel	Le dictionnaire royal françois-anglois et anglois-françois; 
+0.740	8	bim_eighteenth-century_the-royal-dictionary-en_boyer-abel_1756_1	1756	leaves=605	found=70/70	answer=40 letter=334 whose=599	Boyer, Abel	The Royal Dictionary, English and French, French and English
+0.741	8	bim_eighteenth-century_boyers-royal-dictionary_boyer-abel_1777_2	1777	leaves=559	found=70/70	answer=25 letter=313 whose=544	Boyer, Abel.	Boyer's Royal dictionary abridged. In two parts. I. French a
+0.741	7	bim_eighteenth-century_diccionario-espaol-e-in_baretti-giuseppe-marco-_1786	1786	leaves=631	found=70/70	answer=59 letter=414 whose=619	Baretti, Giuseppe 	Diccionario español e ingles, conteniente la significacion y
+0.744	8	bim_eighteenth-century_the-royal-dictionary-abr_boyer-abel_1715_2	1715	leaves=557	found=65/70	answer=14 letter=325 whose=542	Boyer, Abel	The royal dictionary abridged. In two parts. I. French and E
+0.745	5	completedictiona00sher	1789	leaves=660	found=69/70	answer=100 letter=376 whose=641	Sheridan, Thomas, 	A complete dictionary of the English language, : both with r
+0.745	14	bub_gb_b_5SAAAAcAAJ	1786	leaves=640	found=70/70	answer=60 letter=419 whose=623		Diccionario Espanol E Ingles; A Dictionary, English and Span
+0.745	9	boyersroyaldict00boyegoog	1797	leaves=938	found=68/70	answer=240 letter=704 whose=929	Boyer, Abel, 1667-	Boyer's Royal dictionary abridged. In two parts
+0.748	8	acriticalpronou00walkgoog	1810	leaves=643	found=68/70	answer=44 letter=316 whose=623	Walker, John, 1732	A critical pronouncing dictionary and expositor of the Engli
+0.748	8	bim_eighteenth-century_the-royal-dictionary-abr_boyer-abel_1764_0	1764	leaves=571	found=68/70	answer=33 letter=327 whose=557	Boyer, Abel	The royal dictionary abridged. In two parts. ... Containing 
+0.750	3	bim_eighteenth-century_a-spelling-dictionary-of_newbery-john_1781	1781	leaves=341	found=8/70	answer=None letter=None whose=None	Newbery, John	A spelling dictionary of the English language, on a new plan
+0.750	8	bim_eighteenth-century_dictionnaire-royal-fran_boyer-abel_1702_1	1702	leaves=586	found=65/70	answer=39 letter=268 whose=None	Boyer, Abel	Dictionnaire royal, François et Anglois. le François tiré de
+0.755	5	bim_eighteenth-century_a-complete-dictionary-of_sheridan-thomas_1789	1789	leaves=647	found=70/70	answer=87 letter=369 whose=636	Sheridan, Thomas	A complete dictionary of the English language, both with reg
+0.764	8	newuniversaleng00unkngoog	1776	leaves=700	found=70/70	answer=44 letter=494 whose=673	Nathan Bailey	The new universal English dictionary. Buchanan
+0.777	11	10522989bsb	1758	leaves=633	found=70/70	answer=14 letter=341 whose=619	Boyer, Abel	Le Dictionnaire Royal François-Anglois Et Anglois-François: 
+0.785	16	bim_eighteenth-century_a-new-dictionary-in-two-_porny-mr_1763	1763	leaves=958	found=70/70	answer=617 letter=539 whose=589	Porny, Mr.	A new dictionary in two parts English and French and French 
+0.786	12	bim_eighteenth-century_the-universal-etymologic_bailey-n-nathan_1737	1737	leaves=903	found=70/70	answer=338 letter=454 whose=865	Bailey, N. (Nathan	The universal etymological English dictionary: containing an
+0.792	6	bim_eighteenth-century_a-new-french-dictionary-_deletanville-thomas_1771	1771	leaves=1089	found=70/70	answer=483 letter=283 whose=1060	Deletanville, Thom	A new French dictionary, in two parts: the first, French and
+0.792	8	b30501751	1707	leaves=588	found=47/70	answer=45 letter=316 whose=575		Glossographia Anglicana nova : or, a dictionary, interpretin
+0.794	11	bim_early-english-books-1641-1700_the-royal-dictionary-abr_boyer-abel_1700	1700	leaves=1065	found=67/70	answer=489 letter=823 whose=1057	Boyer, Abel	The royal dictionary abridged. 1700
+0.799	14	royaldictionary01boyegoog	1755	leaves=1099	found=69/70	answer=288 letter=822 whose=1083	Boyer, Abel, 1667-	The royal dictionary abridged ... French and English. Englis
+0.807	7	b30414763_0002	1752	leaves=644	found=70/70	answer=304 letter=329 whose=619	Boyer, Abel, 1667-	Dictionnaire royal, françois-anglois et anglois-françois
+0.809	7	bim_eighteenth-century_the-royal-dictionary-en_boyer-a_1752	1752	leaves=633	found=70/70	answer=26 letter=322 whose=612	Boyer, A.	The royal dictionary, English and French: and French and Eng
+0.810	7	bim_eighteenth-century_le-dictionnaire-royal-fr_boyer-abel_1759_2	1759	leaves=635	found=70/70	answer=494 letter=328 whose=616	Boyer, Abel	Le dictionnaire royal françois-anglois et anglois-françois; 
+0.813	5	10495837bsb	1756	leaves=1171	found=43/70	answer=None letter=588 whose=None	Johnson, Samuel	A Dictionary Of The English Language: In Which The Words are
+0.816	5	dictionariumang00kersgoog	1708	leaves=706	found=15/70	answer=None letter=None whose=None	Kersey, John, acti	Dictionarium Anglo-Britannicum; or, A general English dictio
+0.829	16	10522990bsb	1758	leaves=737	found=70/70	answer=428 letter=378 whose=710	Boyer, Abel	Le Dictionnaire Royal François-Anglois Et Anglois-François: 
+0.833	6	boyersdictionary000boyer	1773	leaves=1258	found=70/70	answer=319 letter=627 whose=1237	Boyer, A.	Boyer's Royal French and English Dictionary
+0.845	13	bim_eighteenth-century_dictionnaire-royal-fran_boyer-abel_1780_1	1780	leaves=669	found=70/70	answer=43 letter=362 whose=662	Boyer, Abel	Dictionnaire royal françois anglois et anglois-françois, tir
+0.846	13	bub_gb_vLdoWeJ04RQC	1768	leaves=644	found=67/70	answer=27 letter=369 whose=628	Abel Boyer	Dictionnaire royal francois anglois et angloisfrancois, en a
+0.855	7	ledictionnairer00boye	1783	leaves=1288	found=70/70	answer=75 letter=647 whose=1266	Boyer, Abel, 1667-	Le dictionnaire royal françois-anglois et anglois-françois; 
+0.856	8	bim_eighteenth-century_glossographia-anglicana-_1707	1707	leaves=588	found=35/70	answer=37 letter=320 whose=None		Glossographia Anglicana nova: or, a dictionary, interpreting
+0.859	13	bub_gb_guJ_Nz2icasC	1800	leaves=793	found=70/70	answer=62 letter=438 whose=732		Dictionnaire portatif et de prononciation espagnolfrancais e
+0.859	14	dictionnairepor00cormgoog	1800	leaves=746	found=70/70	answer=84 letter=383 whose=702	Cormon, J. L. Bart	Dictionnaire portatif et de prononciation, espagnol-françai
+0.871	10	bim_eighteenth-century_le-dictionnaire-royal-fr_boyer-abel_1783_2	1783	leaves=679	found=70/70	answer=146 letter=344 whose=660	Boyer, Abel	Le dictionnaire royal françois-anglois et anglois-françois; 
+0.871	13	11281192bsb	1800	leaves=693	found=70/70	answer=72 letter=406 whose=679	Sheridan, Thomas	Sheridans pronouncing and spelling dictionary: in which are 
+0.879	12	bim_eighteenth-century_sheridans-pronouncing-t_sheridan-thomas_1800	1800	leaves=691	found=70/70	answer=55 letter=406 whose=681	Sheridan, Thomas	Sheridan's pronouncing the spelling dictionary, in which are
+0.882	3	b30452600	1706	leaves=718	found=5/70	answer=None letter=None whose=None	Phillips, Edward, 	The new world of words: or, universal English dictionary ...
+0.887	12	bim_eighteenth-century_dictionnaire-royal-fran_boyer-abel_1756_2	1756	leaves=687	found=70/70	answer=144 letter=350 whose=666	Boyer, Abel	Dictionnaire royal, françois-anglois et anglois-françois, ti
+0.890	10	bim_eighteenth-century_the-new-royal-english-di_marriott-charles-rev_1780_2	1780	leaves=552	found=50/70	answer=None letter=179 whose=529	Marriott, Charles,	The new Royal English dictionary; or complete library of gra
+0.892	10	bim_eighteenth-century_le-dictionnaire-royal-fr_boyer-abel_1773_2	1773	leaves=689	found=70/70	answer=28 letter=348 whose=670	Boyer, Abel	Le dictionnaire royal françois-anglois et anglois-françois; 
+0.901	12	bim_eighteenth-century_a-new-universal-english-_rider-william_1759	1759	leaves=728	found=70/70	answer=73 letter=537 whose=717	Rider, William	A new universal English dictionary: or, a compleat treasure 
+0.901	14	bim_eighteenth-century_the-royal-dictionary-en_boyer-abel_1756_2	1756	leaves=701	found=70/70	answer=31 letter=352 whose=676	Boyer, Abel	The Royal Dictionary, English and French, French and English
+0.903	7	bim_eighteenth-century_a-dictionary-of-the-engl_johnson-samuel-lld_1755_1	1755	leaves=1164	found=58/70	answer=97 letter=685 whose=None	Johnson, Samuel, L	A dictionary of the English language: in which the words are
+0.905	10	bim_eighteenth-century_dictionarium-anglo-brita_kersey-john_1721	1721	leaves=697	found=32/70	answer=17 letter=377 whose=685	Kersey, John	Dictionarium Anglo-Britannicum: or, a general English dictio
+0.913	16	bub_gb_P44oUd4U298C	1808	leaves=771	found=70/70	answer=67 letter=428 whose=726	Boyer, Abel (1667-	The New dictionary French and English and English and French
+0.915	12	bim_eighteenth-century_dictionnaire-royal-fran_boyer-abel_1702_2	1702	leaves=711	found=68/70	answer=418 letter=373 whose=699	Boyer, Abel	Dictionnaire royal, François et Anglois. le François tiré de
+0.920	11	10522991bsb	1769	leaves=765	found=70/70	answer=98 letter=422 whose=755	Bojer, A.	Dictionnaire Royal, Français-Anglois Et Anglois-François: Ti
+0.920	12	bim_eighteenth-century_dictionnaire-royal-fran_boyer-abel_1768_1	1768	leaves=765	found=70/70	answer=96 letter=424 whose=758	Boyer, Abel	Dictionnaire royal, françois-anglois et anglois-françois tir
+0.924	9	bim_eighteenth-century_dictionarium-anglo-brita_kersey-john-the-younge_1708	1708	leaves=694	found=42/70	answer=4 letter=375 whose=None	Kersey, John, the 	Dictionarium Anglo-Britannicum: or, a general English dictio
+0.936	17	bim_eighteenth-century_dictionarium-anglo-brita_kersey-john_1715	1715	leaves=709	found=48/70	answer=34 letter=389 whose=None	Kersey, John	Dictionarium Anglo-Britannicum: or, a general English dictio
+0.953	33	11223846bsb	1805	leaves=785	found=70/70	answer=72 letter=413 whose=755	Johnson, Samuel	The synonymous, etymological, and pronouncing english dictio
+0.959	25	11009915bsb	1760	leaves=777	found=70/70	answer=72 letter=416 whose=761	Johnson, Samuel	A Dictionary of the English Language: in which the Words are
+0.964	14	bim_eighteenth-century_dictionnaire-royal-fran_boyer-abel_1780_2	1780	leaves=761	found=70/70	answer=304 letter=483 whose=736	Boyer, Abel	Dictionnaire royal françois anglois et anglois-françois, tir
+0.965	36	nouveaudictionna00nuge	1800	leaves=1146	found=70/70	answer=392 letter=715 whose=1078	Nugent, Thomas, 17	Nouveau dictionnaire français-anglais et anglais-français
+0.970	23	bim_eighteenth-century_a-new-dictionary-of-the-_kenrick-w-william_1773	1773	leaves=806	found=70/70	answer=85 letter=448 whose=793	Kenrick, W. (Willi	A new dictionary of the English language: containing, not on
+0.970	48	synonymousetymo00johngoog	1805	leaves=791	found=70/70	answer=78 letter=423 whose=763	Perry, William, 17	The synonymous, etymological, and pronouncing English dictio
+1.006	11	bim_eighteenth-century_a-new-complete-english-d_marchant-john-gent_1760	1760	leaves=803	found=70/70	answer=80 letter=474 whose=793	[Marchant, John, G	A new complete English dictionary, peculiarly adapted to the
+1.045	12	b30449819	1730	leaves=832	found=58/70	answer=50 letter=816 whose=None	Bailey, N. (Nathan	Dictionarium Britannicum: or a more compleat universal etymo
+1.060	13	bim_eighteenth-century_the-new-royal-and-univer_johnson-j-dd-frs_1763_2	1763	leaves=397	found=36/70	answer=None letter=13 whose=384	Johnson, J., D.D.,	The new royal and universal English dictionary. ... To which
+1.085	8	bim_eighteenth-century_a-dictionary-of-the-engl_johnson-samuel_1785_2	1785	leaves=1094	found=62/70	answer=580 letter=33 whose=1049	Johnson, Samuel	A dictionary of the English language: in which the words are
+1.086	9	bim_eighteenth-century_a-new-general-english-di_dyche-thomas_1771	1771	leaves=912	found=70/70	answer=892 letter=460 whose=876	Dyche, Thomas	A new general English dictionary; peculiarly calculated for 
+1.088	10	bim_eighteenth-century_dictionnaire-royal-fran_boyer-abel_1768_2	1768	leaves=851	found=70/70	answer=655 letter=434 whose=821	Boyer, Abel	Dictionnaire royal, françois-anglois et anglois-françois tir
+1.089	12	bim_eighteenth-century_an-universal-dictionary-_1763	1763	leaves=900	found=70/70	answer=74 letter=515 whose=886		An universal dictionary of the English language. ... To whic
+1.089	11	bim_eighteenth-century_an-universal-etymologica_bailey-n-nathan_1764	1764	leaves=901	found=70/70	answer=63 letter=515 whose=888	Bailey, N. (Nathan	An universal etymological dictionary of the English language
+1.090	7	bim_eighteenth-century_the-complete-english-dic_barlow-frederick_1772_2	1772	leaves=512	found=43/70	answer=None letter=118 whose=479	Barlow, Frederick.	The complete English dictionary: or, general repository of t
+1.091	10	10522992bsb	1768	leaves=851	found=70/70	answer=655 letter=434 whose=828	Bojer, A.	Dictionnaire Royal, Français-Anglois Et Anglois-François: Ti
+1.096	9	bim_eighteenth-century_a-general-dictionary-of-_sheridan-thomas_1784	1784	leaves=924	found=70/70	answer=85 letter=527 whose=58	Sheridan, Thomas	A general dictionary of the English language. One main objec
+1.105	11	b30449698	1736	leaves=932	found=70/70	answer=80 letter=493 whose=876	Bailey, N. (Nathan	Dictionarium Britannicum: or a more compleat universal etymo
+1.113	11	bim_eighteenth-century_sheridan-improved-a-gen_jones-stephen_1798	1798	leaves=896	found=70/70	answer=56 letter=460 whose=861	Jones, Stephen	Sheridan improved. A general pronouncing and explanatory dic
+1.116	18	bub_gb_030pPyvwS9MC	1736	leaves=930	found=70/70	answer=53 letter=490 whose=873	Nathan Bailey	Dictionarium Britannicum Or a More Compleat Universal Etymol
+1.136	8	bim_eighteenth-century_a-new-general-english-di_dyche-thomas_1754	1754	leaves=919	found=70/70	answer=42 letter=458 whose=882	Dyche, Thomas	A new general English dictionary; peculiarly calculated for 
+1.142	10	adictionaryengl00johngoog	1768	leaves=953	found=70/70	answer=102 letter=518 whose=933	Samuel Johnson	A dictionary of the English language. Abstracted from the fo
+1.146	11	bim_eighteenth-century_a-new-general-english-di_dyche-thomas_1758	1758	leaves=923	found=70/70	answer=477 letter=464 whose=885	Dyche, Thomas	A new general English dictionary; peculiarly calculated for 
+1.149	9	bim_eighteenth-century_the-new-royal-and-univer_johnson-j-dd-frs_1763_1	1763	leaves=509	found=35/70	answer=58 letter=None whose=None	Johnson, J., D.D.,	The new royal and universal English dictionary. ... To which
+1.157	8	bim_eighteenth-century_a-new-general-english-di_dyche-thomas_1760	1760	leaves=899	found=70/70	answer=52 letter=457 whose=875	Dyche, Thomas	A new general English dictionary; peculiarly calculated for 
+1.163	8	bub_gb_D6zrCVym1XsC	1740	leaves=922	found=70/70	answer=44 letter=468 whose=881	Dyche, Thomas, m. 	A new general English dictionary ; peculiarly calculated for
+1.166	10	bim_eighteenth-century_the-royal-english-dictio_fenning-daniel_1761	1761	leaves=945	found=70/70	answer=75 letter=638 whose=933	Fenning, Daniel	The royal English dictionary: or, a treasury of the English 
+1.168	9	bim_eighteenth-century_a-new-general-english-di_dyche-thomas_1750	1750	leaves=919	found=70/70	answer=898 letter=471 whose=882	Dyche, Thomas	A new general English dictionary; peculiarly calculated for 
+1.179	14	bim_eighteenth-century_an-universal-etymologica_bailey-n_1770	1770	leaves=916	found=70/70	answer=54 letter=478 whose=896	Bailey, N.	An universal etymological English dictionary. The two and tw
+1.184	9	bim_eighteenth-century_a-new-general-english-di_dyche-thomas_1744	1744	leaves=927	found=70/70	answer=78 letter=466 whose=892	Dyche, Thomas	A new general English dictionary; peculiarly calculated for 
+1.186	10	bim_eighteenth-century_a-complete-dictionary-of_sheridan-thomas_1790	1790	leaves=977	found=70/70	answer=112 letter=537 whose=962	Sheridan, Thomas	A complete dictionary of the English language, both with reg
+1.188	5	bim_eighteenth-century_a-general-dictionary-of-_sheridan-thomas-m-a-_1780_1	1780	leaves=570	found=39/70	answer=120 letter=None whose=50	Sheridan, Thomas, 	A general dictionary of the English language. One main objec
+1.190	8	bim_eighteenth-century_a-new-general-english-di_dyche-thomas_1740	1740	leaves=921	found=70/70	answer=694 letter=471 whose=883	Dyche, Thomas	A new general English dictionary; peculiarly calculated for 
+1.191	11	universaletymolo00bailuoft	1726	leaves=946	found=70/70	answer=60 letter=491 whose=917	Bailey, N. (Nathan	An universal etymological English dictionary, comprehending 
+1.192	9	bim_eighteenth-century_a-new-general-english-di_dyche-thomas_1777	1777	leaves=912	found=70/70	answer=462 letter=465 whose=876	Dyche, Thomas	A new general English dictionary; peculiarly calculated for 
+1.207	10	baileyuniversaletymdict7ed	1735	leaves=952	found=70/70	answer=58 letter=494 whose=927	Nathan Bailey	An Universal Etymological English Dictionary: [...]
+1.213	8	bim_eighteenth-century_an-universal-etymologica_bailey-n-nathan_1783	1783	leaves=947	found=70/70	answer=34 letter=497 whose=926	Bailey, N. (Nathan	An universal etymological English dictionary: ... A new edit
+1.215	9	bim_eighteenth-century_an-universal-etymologica_bailey-n-nathan_1762	1762	leaves=944	found=70/70	answer=56 letter=492 whose=925	Bailey, N., (Natha	An universal etymological English dictionary; ... Twentieth 
+1.217	9	10582005bsb	1764	leaves=957	found=70/70	answer=40 letter=499 whose=932	Bailey, Nathan	An universal etymological English dictionary ...
+1.217	11	anuniversaletym00unkngoog	1753	leaves=952	found=70/70	answer=56 letter=496 whose=931	Nathan Bailey	An universal etymological English dictionary. [Another]
+1.218	9	bim_eighteenth-century_an-universal-etymologica_bailey-n-nathan_1735	1735	leaves=955	found=70/70	answer=60 letter=498 whose=935	Bailey, N. (Nathan	An universal etymological English dictionary: ... The sevent
+1.220	8	bim_eighteenth-century_an-universal-etymologica_bailey-n-nathan_1726	1726	leaves=945	found=70/70	answer=33 letter=493 whose=925	Bailey, N. (Nathan	An universal etymological English dictionary: ... The third 
+1.220	8	bim_eighteenth-century_an-universal-etymologica_bailey-n-nathan_1728	1728	leaves=947	found=70/70	answer=33 letter=495 whose=927	Bailey, N. (Nathan	An universal etymological English dictionary: ... the fourth
+1.221	10	bim_eighteenth-century_an-universal-etymologica_bailey-n-nathan_1782	1782	leaves=957	found=70/70	answer=60 letter=497 whose=938	Bailey, N., (Natha	An universal etymological English dictionary; ... By N. Bail
+1.222	10	bim_eighteenth-century_an-universal-etymologica_bailey-n-nathan_1749	1749	leaves=953	found=70/70	answer=41 letter=498 whose=933	Bailey, N. (Nathan	An universal etymological English dictionary; ... The thirte
+1.226	8	bim_eighteenth-century_the-royal-english-dictio_fenning-daniel_1771	1771	leaves=968	found=70/70	answer=73 letter=616 whose=956	Fenning, Daniel	The royal English dictionary; or, a treasury of the English 
+1.227	9	bim_eighteenth-century_an-universal-etymologica_bailey-n-nathan_1782_0	1782	leaves=955	found=70/70	answer=58 letter=495 whose=936	Bailey, N. (Nathan	An universal etymological English dictionary; ... By N. Bail
+1.228	8	royalenglishdict00fenn	1771	leaves=970	found=70/70	answer=29 letter=606 whose=950	Fenning, Daniel	The Royal English Dictionary, or, A treasury of the english 
+1.229	9	bim_eighteenth-century_an-universal-etymologica_bailey-n-nathan_1757	1757	leaves=953	found=70/70	answer=56 letter=494 whose=933	Bailey, N. (Nathan	An universal etymological English dictionary; ... Seventeent
+1.233	6	bim_eighteenth-century_a-dictionary-of-the-engl_johnson-samuel_1794	1794	leaves=977	found=70/70	answer=64 letter=509 whose=959	Johnson, Samuel	A dictionary of the English language: in which the words are
+1.239	6	b30538798_0001	1721	leaves=976	found=70/70	answer=41 letter=505 whose=950		An universal etymological English dictionary : comprehending
+1.240	8	bim_eighteenth-century_an-universal-etymologica_bailey-n-nathan_1775	1775	leaves=961	found=70/70	answer=34 letter=502 whose=941	Bailey, N. (Nathan	An universal etymological English dictionary; ... The twenty
+1.243	9	bim_eighteenth-century_an-universal-etymologica_bailey-n-nathan_1761	1761	leaves=962	found=70/70	answer=36 letter=502 whose=942	Bailey, N. (Nathan	An universal etymological English dictionary; ... Eighteenth
+1.253	8	baileyuniversaletymdict1ed	1721	leaves=986	found=70/70	answer=67 letter=512 whose=961	Nathan Bailey	An Universal Etymological English Dictionary: [...]
+1.255	6	generaldictionar00sher	1780	leaves=1090	found=70/70	answer=125 letter=602 whose=47	Sheridan, Thomas, 	A general dictionary of the English language. : One main obj
+1.255	8	bim_eighteenth-century_an-universal-etymologica_bailey-n-nathan_1755	1755	leaves=969	found=70/70	answer=44 letter=506 whose=945	Bailey, N. (Nathan	An universal etymological English dictionary; ... The sixtee
+1.255	6	bim_eighteenth-century_an-universal-etymologica_bailey-n-nathan_1724	1724	leaves=973	found=70/70	answer=57 letter=505 whose=952	Bailey, N. (Nathan	An universal etymological English dictionary: ... The second
+1.256	6	bim_eighteenth-century_a-dictionary-of-the-engl_johnson-samuel_1790	1790	leaves=990	found=70/70	answer=64 letter=523 whose=973	Johnson, Samuel	A dictionary of the English language: in which the words are
+1.256	6	baileyuniversaletymdict2ed	1724	leaves=986	found=70/70	answer=983 letter=505 whose=960	Nathan Bailey	An Universal Etymological English Dictionary: [...]
+1.260	8	bim_eighteenth-century_an-universal-etymologica_bailey-n-nathan_1770	1770	leaves=979	found=70/70	answer=33 letter=500 whose=959	Bailey, N. (Nathan	An universal etymological English dictionary; ... The twenty
+1.271	9	acriticalpronou05walkgoog	1806	leaves=1124	found=70/70	answer=173 letter=625 whose=1091	Walker, John, 1732	A critical pronouncing dictionary, and expositor of the Engl
+1.278	6	universaletymol00bail	1775	leaves=1008	found=70/70	answer=65 letter=525 whose=980	Bailey, N. (Nathan	An universal etymological English dictionary, comprehending 
+1.282	10	bim_eighteenth-century_harrisons-edition-with_johnson-samuel_1786	1786	leaves=1064	found=70/70	answer=123 letter=536 whose=1035	Johnson, Samuel	Harrison's edition, with his life of the author. A dictionar
+1.284	10	bim_eighteenth-century_the-royal-english-dictio_fenning-daniel_1763	1763	leaves=1003	found=70/70	answer=73 letter=638 whose=990	Fenning, Daniel	The royal English dictionary: or, a treasury of the English 
+1.290	8	universaletymolo00bail	1763	leaves=1020	found=70/70	answer=74 letter=539 whose=992	Bailey, N. (Nathan	An universal etymological English dictionary
+1.292	5	10711897bsb	1799	leaves=1139	found=54/70	answer=157 letter=833 whose=None	Johnson, Samuel	Dictionary of the English language. 1
+1.297	6	bim_eighteenth-century_a-general-dictionary-of-_sheridan-thomas-m-a-_1780_2	1780	leaves=491	found=31/70	answer=None letter=22 whose=471	Sheridan, Thomas, 	A general dictionary of the English language. One main objec
+1.300	5	generaldictionar02sher	1780	leaves=498	found=36/70	answer=None letter=22 whose=472	Sheridan, Thomas, 	A general dictionary of the English language. : One main obj
+1.304	11	bim_eighteenth-century_a-complete-and-universal_barclay-james-curate-o_1792	1792	leaves=1036	found=70/70	answer=80 letter=651 whose=1000	Barclay, James, Cu	A complete and universal English dictionary: including not o
+1.313	4	bim_eighteenth-century_dictionary-of-the-engli_johnson-samuel_1760_1	1760	leaves=578	found=40/70	answer=72 letter=None whose=None	Johnson, Samuel.	[Dictionary of the English language. Abridgments] A dictiona
+1.323	5	bim_eighteenth-century_a-dictionary-of-the-engl_johnson-samuel_1792_1	1792	leaves=575	found=38/70	answer=51 letter=11 whose=None	Johnson, Samuel	A dictionary of the English language: in which the words are
+1.324	4	bim_eighteenth-century_a-dictionary-of-the-engl_johnson-samuel_1799_2	1799	leaves=486	found=36/70	answer=None letter=17 whose=469	Johnson, Samuel	A dictionary of the English language; in which the words are
+1.327	3	nouveaudictionna00clif	1800	leaves=1124	found=70/70	answer=1097 letter=1103 whose=1078	Clifton, E. (Ebene	Nouveau dictionnaire anglais-francaise et francaise-anglais 
+1.364	5	bim_eighteenth-century_the-complete-english-dic_barlow-frederick_1772_1	1772	leaves=530	found=27/70	answer=64 letter=None whose=None	Barlow, Frederick.	The complete English dictionary: or, general repository of t
+1.366	4	acompletedictio01shergoog	1790	leaves=523	found=37/70	answer=None letter=26 whose=502	Sheridan, Thomas, 	A complete dictionary of the English language, both with reg
+1.380	12	b30457634	1764	leaves=1132	found=70/70	answer=39 letter=731 whose=1114	Bailey, N. (Nathan	A new universal etymological English dictionary. Containing 
+1.385	4	10582312bsb	1790	leaves=527	found=37/70	answer=None letter=26 whose=505	Sheridan, Thomas	A complete dictionary of the English language, both with reg
+1.387	4	bim_eighteenth-century_a-complete-dictionary-of_sheridan-thomas_1790_2	1790	leaves=514	found=37/70	answer=None letter=20 whose=499	Sheridan, Thomas	A complete dictionary of the English language, both with reg
+1.398	10	bim_eighteenth-century_a-complete-and-universal_barclay-james-curate-o_1782	1782	leaves=1135	found=70/70	answer=77 letter=712 whose=1092	Barclay, James, Cu	A complete and universal English dictionary on a new plan : 
+1.409	7	bim_eighteenth-century_the-new-and-complete-dic_ash-john_1775_1_0	1775	leaves=1239	found=70/70	answer=68 letter=1203 whose=1108	Ash, John	The new and complete dictionary of the English language. ...
+1.416	9	bim_eighteenth-century_a-complete-and-universal_barclay-james-curate-o_1774	1774	leaves=1132	found=70/70	answer=80 letter=700 whose=1085	Barclay, James, Cu	A complete and universal English dictionary on a new plan: i
+1.416	4	completedictiona02sheriala	1797	leaves=600	found=42/70	answer=None letter=87 whose=575	Sheridan, Thomas, 	A complete dictionary of the English language, both with reg
+1.416	11	bim_eighteenth-century_a-dictionary-of-the-engl_johnson-samuel_1785	1785	leaves=1128	found=69/70	answer=62 letter=578 whose=1099	Johnson, Samuel	A dictionary of the English language: in which the words are
+1.458	5	acompletedictio00unkngoog	1797	leaves=608	found=42/70	answer=None letter=89 whose=589	Thomas Sheridan	A complete dictionary of the English language
+1.468	5	bim_eighteenth-century_dictionary-abridgment_johnson-samuel-ll-d_1786_2	1786	leaves=546	found=36/70	answer=None letter=13 whose=527	Johnson, Samuel, L	[Dictionary, Abridgment. 1786]. A dictionary of the English 
+1.475	5	bim_eighteenth-century_a-dictionary-of-the-engl_johnson-samuel_1778_2	1778	leaves=546	found=36/70	answer=None letter=9 whose=527	Johnson, Samuel	A dictionary of the English language: in which the words are
+1.477	5	bim_eighteenth-century_a-dictionary-of-the-engl_johnson-samuel_1756_2	1756	leaves=547	found=36/70	answer=None letter=17 whose=526	Johnson, Samuel	A dictionary of the English language: in which the words are
+1.478	5	bim_eighteenth-century_a-dictionary-of-the-engl_johnson-samuel_1792_2	1792	leaves=547	found=36/70	answer=None letter=17 whose=526	Johnson, Samuel	A dictionary of the English language: in which the words are
+1.480	5	bim_eighteenth-century_a-dictionary-of-the-engl_johnson-samuel_1773_2	1773	leaves=548	found=36/70	answer=None letter=17 whose=528	Johnson, Samuel	A dictionary of the English language: in which the words are
+1.483	5	10582164bsb	1756	leaves=605	found=40/70	answer=None letter=27 whose=550	Johnson, Samuel	A Dictionary Of The English Language: In Which The Words are
+1.484	3	dictionaryofengl02john	1756	leaves=560	found=36/70	answer=None letter=22 whose=533	Johnson, Samuel, 1	A Dictionary of the English language : in which the words ar
+1.492	5	bim_eighteenth-century_a-dictionary-of-the-engl_johnson-samuel_1792_2_0	1792	leaves=546	found=36/70	answer=None letter=17 whose=527	Johnson, Samuel	A dictionary of the English language: in which the words are
+1.493	5	bim_eighteenth-century_dictionary-of-the-engli_johnson-samuel_1760_2	1760	leaves=550	found=36/70	answer=None letter=17 whose=531	Johnson, Samuel.	[Dictionary of the English language. Abridgments] A dictiona
+1.496	7	bim_eighteenth-century_dictionary-of-the-engli_johnson-samuel_1770_2	1770	leaves=555	found=36/70	answer=None letter=17 whose=533	Johnson, Samuel.	[Dictionary of the English language. Abridgments] A dictiona
+1.800	5	11173797bsb	1784	leaves=1207	found=26/70	answer=None letter=None whose=None	Johnson, Samuel	A Dictionary Of The English Language: In Which The Words are
+1.820	3	bim_eighteenth-century_diccionario-nuevo-de-las_connelly-thomas_1797_1	1797	leaves=734	found=34/70	answer=48 letter=None whose=None	Connelly, Thomas	Diccionario nuevo de las dos lenguas espanola é inglesa en q
+1.849	4	diccionarionuevo02connuoft	1797	leaves=704	found=36/70	answer=None letter=36 whose=675	Connelly, Thomas; 	Diccionario nuevo y completo de las lenguas española é ingle
+2.272	3	bim_eighteenth-century_diccionario-nuevo-de-las_connelly-thomas_1797_2	1797	leaves=1110	found=49/70	answer=None letter=273 whose=1079	Connelly, Thomas	Diccionario nuevo de las dos lenguas espanola é inglesa en q
+2.446	7	bim_eighteenth-century_a-dictionary-of-the-engl_johnson-samuel_1786_2	1786	leaves=989	found=41/70	answer=None letter=19 whose=929	Johnson, Samuel	A dictionary of the English language: in which the words are
+2.503	5	bim_eighteenth-century_a-dictionary-of-the-engl_johnson-samuel_1799_1_0	1799	leaves=1131	found=39/70	answer=121 letter=None whose=None	Johnson, Samuel	A dictionary of the English language: in which the words are
+2.504	2	bub_gb_Nk9NAAAAcAAJ	1799	leaves=1138	found=25/70	answer=159 letter=None whose=None	Johnson, Samuel	Dictionary of the English language. 1 (1799)
+2.562	5	bim_eighteenth-century_a-dictionary-of-the-engl_johnson-samuel_1798_1	1798	leaves=1098	found=33/70	answer=155 letter=None whose=None	Johnson, Samuel	A dictionary of the English language: in which the words are
+2.742	2	b30451541_0001	1755	leaves=1179	found=14/70	answer=95 letter=None whose=None	Johnson, Samuel, 1	A dictionary of the English language: in which the words are
+2.764	7	bim_eighteenth-century_a-dictionary-of-the-engl_johnson-samuel_1799_2_0	1799	leaves=1028	found=34/70	answer=None letter=25 whose=981	Johnson, Samuel	A dictionary of the English language: in which the words are
+2.839	5	10711898bsb	1799	leaves=1067	found=31/70	answer=None letter=None whose=None	Johnson, Samuel	Dictionary of the English language. 2
+2.840	4	dictionaryofeng02john	1799	leaves=1042	found=21/70	answer=None letter=27 whose=None	Johnson, Samuel, 1	A dictionary of the English language : in which the words ar
+3.154	2	bim_eighteenth-century_diccionario-nuevo-de-las_connelly-thomas_1797_1_0	1797	leaves=975	found=25/70	answer=173 letter=None whose=None	Connelly, Thomas	Diccionario nuevo de las dos lenguas espanola é inglesa en q
+3.301	2	b30451541_0002	1755	leaves=1179	found=11/70	answer=None letter=None whose=None	Johnson, Samuel, 1	A dictionary of the English language: in which the words are
+4.231	4	adictionaryengl02johngoog	1805	leaves=922	found=11/70	answer=None letter=None whose=None	Johnson, Samuel, 1	A dictionary of the English language : in which the words ar
+nan	0	bim_eighteenth-century_an-east-spelling-dictio_newbery-john_1748	1748	leaves=275	found=0/70	answer=None letter=None whose=None	Newbery, John.	[An east spelling-dictionary]. [A spelling-dictionary of the
+nan	0	bim_eighteenth-century_a-new-spelling-dictionar_newbery-john_1780	1780	leaves=342	found=0/70	answer=None letter=None whose=None	Newbery, John	A new spelling dictionary of the English language, on a conc

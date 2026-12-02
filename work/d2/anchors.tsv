@@ -1,0 +1,225 @@
+page	col	entry	word	suffix	class	numbering	provenance	note
+2	2	18	able		clean	G	eval:3044-45:line2.12	
+4	1	6	absence		clean	G	eval:3044-45:line2.5	
+6	2	4	accomplish	+d	clean	G	eval:3044-45:line28.11	
+8	1	15	acquainted		clean	G	eval:3044-45:line43.6	
+8	1	24	acquisition		clean	W	clean2:1652	
+10	2	14	adieu		clean	W	clean2:1652	
+16	1	21	after		clean	W	clean2:1652	
+23	1	15	alter		clean	G	eval:3044-45:line19.4	
+23	1	21			unread	W	wb:2877	
+30	1	29	answer		clean	W	clean2:2877	
+30	1	29			unread	G	wb:2916	
+30	2	21			unread	W	wb:2877	
+37	1	8	april		clean	W	clean2:1652	
+45	1	28	attache		clean	W	clean2:1652	
+47	1	21	attachment		clean	G	clean2:2916	
+47	1	21			unread	W	wb:2877	
+60	1	19	bearer		clean	W	clean2:1652	
+61	1	18	becoming		clean	G	eval:3044-45:line31.11	
+62	1	17	beginning	+ing	conflict	G	eval:3044-45:line21.1	"before" at entry 30 and "beginning" at entry 17 of the same column contradict alphabetical order
+62	1	30	before		conflict	G	eval:3044-45:line42.8	"before" at entry 30 and "beginning" at entry 17 of the same column contradict alphabetical order
+63	2	16			unread	G	eval:3044-45:line25.7	
+66	2	17	better		clean	W	clean2:1652	
+76	1	29	bosom		clean	W	clean2:1633 | clean2:1652	
+78	1	27	brad		clean	G	eval:3044-45:line43.1	
+89	2	13	calculate		clean	G	eval:3044-45:line38.9	
+91	1	26	can		clean	G	eval:3044-45:line18.8 | eval:3044-45:line19.3	
+91	2	26	can		conflict	G	eval:3044-45:line15.6	same word is 91.[26]- four times: column mark slip
+96	1	13	carry		clean	G	eval:3044-45:line38.12 | eval:3044-45:line26.2 | eval:3044-45:line29.9	
+103	2	40	chamber		doubtful	G	clean2:2916	impossible page/entry number
+105	1	14	characters		clean	G	eval:3044-45:line27.7	
+113	1	4	cipher		clean	G	clean2:2916	
+114	1	20	circumstance		clean	G	eval:3044-45:line43.10	
+115	1	8	citizen		clean	G	eval:3044-45:line36.9	
+115	1	20	civil		clean	W	clean2:1652	
+119	1	14	dignity		nonmono	G	eval:3044-45:line32.1	word out of alphabetical order relative to the other anchors
+123	2	2	dispatch		doubtful	G	clean2:2916	commented out in clean2
+131	1	13	conquest		doubtful	W	clean2:2877	commented out in clean2; bank marks uncertain
+133	1	8	complete		clean	G	eval:3044-45:line4.10	
+140	1	8	confidence		clean	W	clean2:1633	
+143	2	13	connection		clean	W	clean2:1652	
+144	2	16	consequence		clean	G	eval:3044-45:line35.2 | eval:3044-45:line7.2	
+145	1	16			unread	W	wb:2877	
+152	2	2	commitment		doubtful	W	wb:1652	bank marks uncertain
+153	1	5	conveyance		clean	G	eval:3044-45:line9.10	
+153	1	5	correspondence or conveyance		doubtful	W	clean2:1652	commented out in clean2
+161	2	20	countries		conflict	G	eval:3044-45:line40.9	"countries" is both 161.[20]= and 162.[1]-
+162	1	1	countries		conflict	G	eval:3044-45:line17.6	"countries" is both 161.[20]= and 162.[1]-
+168	2	9	crowned		clean	G	eval:3044-45:line32.4	
+180	1	25	december		clean	W	clean2:1633	
+182	2	9	depend		conflict	G	eval:3044-45:line24.7	same word is 189.[9]= in LOC 2916 and "dependence" is 189.[14]=: 182 is a misread 189
+189	2	9	depend		clean	G	clean2:2916	
+189	2	14	dependence		clean	G	eval:3044-45:line4.8	
+192	1	10	described		clean	G	eval:3044-45:line1.7	
+192	2	10	deserve		clean	G	clean2:2916	
+193	2	22			unread	W	wb:1652	
+194	1	10	destroy		clean	G	eval:3044-45:line34.2	
+210	1	18	disposition		clean	G	eval:3044-45:line38.5	
+212	2	20	distance		clean	G	eval:3044-45:line8.8	
+217	2	14	dollar		clean	W	clean2:1652	
+225	2	27	duplicate		clean	G	eval:3044-45:line14.3	
+229	2	25	effects		clean	G	eval:3044-45:line7.11	
+236	2	5	employ		clean	G	eval:3044-45:line30.3	
+238	1	12	enclose		clean	G+W	clean2:1652 | clean2:2916	
+238	2	7	encourage		clean	W	clean2:1652	
+240	1	17	engage		clean	W	clean2:1652	
+245	2	6	epoch		clean	G	eval:3044-45:line41.11	
+249	1	8	establish		clean	G	eval:3044-45:line31.6	
+251	1	1			unread	W	wb:1652	
+251	1	3	even		clean	G	eval:3044-45:line28.6	
+251	1	3			unread	G	eval:3044-45:line29.3	
+251	1	11	eventful		clean	W	clean2:1652	
+251	1	15	ever		clean	G	eval:3044-45:line25.9	
+251	1	15			unread	W	wb:2877	
+251	2	6	every		clean	G	clean2:2916 | eval:3044-45:line11.3 | eval:3044-45:line43.9	
+255	1	17	execution		clean	G	eval:3044-45:line26.4 | eval:3044-45:line29.11 | eval:3044-45:line39.4	
+256	1	3	exertion		clean	G	clean2:2916	
+259	1	12	express		clean	G	clean2:2916	
+260	1	22	extensively		clean	G	eval:3044-45:line13.5	
+269	1	1	favorable		clean	G	eval:3044-45:line7.10	
+269	1	29	favor		conflict	G	clean2:2916	"favorable" is entry 1 of the same column; "favor" cannot follow it at entry 29
+277	1	113	confidentially		doubtful	W	wb:2877	only in the uncleaned bank; impossible page/entry number
+285	2	6	follow		clean	G+W	clean2:1652 | eval:3044-45:line40.1	
+286	2	14	for		clean	G	clean2:2916 | eval:3044-45:line11.6 | eval:3044-45:line12.5 | eval:3044-45:line8.1 | eval:3044-45:line9.1 | eval:3044-45:line9.8	
+287	2	1	ford		clean	G	eval:3044-45:line43.2	
+291	1	5	fortune		clean	W	clean2:1652	
+294	2	20	friend		clean	G+W	clean2:1633 | clean2:1652 | eval:3044-45:line6.6	
+294	2	20	garrison		conflict	G	eval:3044-45:line9.6	same code is "friend" elsewhere in the same letter
+299	2	12	further		clean	G	eval:3044-45:line42.2	
+306	1	3	gentleman		clean	G+W	clean2:1652 | eval:3044-45:line6.8	
+324	2	14	had		clean	G	eval:3044-45:line42.11	
+326	1	16	henceforth		doubtful	W	wb:2877	bank marks uncertain
+326	1	17	delivered		doubtful	W	wb:2877	only in the uncleaned bank
+327	1	20	happened		clean	G	eval:3044-45:line41.4	
+338	2	25	high		clean	W	clean2:1652	
+339	2	21	his		clean	G	eval:3044-45:line5.5	
+347	1	11	however		clean	G	eval:3044-45:line3.10	
+349	2	1	hurry		clean	G	eval:3044-45:line11.1	
+360	1	4	impediment		clean	G	clean2:2916	
+362	1	2	important		clean	W	clean2:1652	
+371	1	20	indeed		clean	G	eval:3044-45:line18.6	
+371	1	21	independence		conflict	G	eval:3044-45:line20.7	"indeed" is 371.[20]- ; "independence" cannot be the next entry (the unsolved transcript reads 391.[21]-)
+375	2	20	infallibly		clean	G	eval:3044-45:line39.11	
+376	2	1	information		clean	W	clean2:1652	
+377	1	4	intrigue		doubtful	W	clean2:1652	commented out in clean2
+382	1	17			unread	W	wb:2877	
+382	1	18	measurable		doubtful	W	wb:1652	bank marks uncertain
+385	2	6	insurrection		clean	G	eval:3044-45:line37.9	
+385	2	21	intelligence		clean	G	clean2:2916	
+387	1	5	interesting		clean	W	clean2:1652	
+387	2	5	interest		clean	G	eval:3044-45:line17.3 | eval:3044-45:line18.2	
+390	2	10	into		clean	G	eval:3044-45:line26.3 | eval:3044-45:line29.10 | eval:3044-45:line39.3	
+394	1	19			unread	G	eval:3044-45:line27.3	
+399	2	22	just		clean	G	clean2:2916	
+400	1	2	justice		clean	G	eval:3044-45:line25.1	
+402	1	20	kindness		clean	W	clean2:1652	
+402	1	24	king		clean	G	clean2:2916	
+414	2	8	letter		clean	W	clean2:1652	
+417	2	16	likewise		clean	G	eval:3044-45:line15.2	
+431	2	1	manner		clean	G	eval:3044-45:line36.6	
+436	2	14	measure		clean	G	eval:3044-45:line26.10	
+436	2	15			unread	G	eval:3044-45:line38.1	
+439	1	18	mercenary		clean	G	eval:3044-45:line29.1	
+441	2	31	might		clean	G	eval:3044-45:line35.11	
+442	2	20	millions		clean	G	eval:3044-45:line30.4	
+446	1	1	missing	+ing	clean	G	eval:3044-45:line9.4	
+448	1	21	moment		clean	G	clean2:2916	
+455	2	16	mutual		clean	G	eval:3044-45:line17.2	
+455	2	22	my		clean	G	clean2:2916	
+458	1	20			unread	W	wb:1652	
+460	1	1	never		clean	G	eval:3044-45:line29.7 | eval:3044-45:line34.1	
+460	1	11			unread	G	wb:2916	
+461	1	27			unread	W	wb:2877	
+462	1	1	no		clean	W	clean2:1652	
+464	1	13	notice		clean	G	clean2:2916	
+465	1	20	number		clean	G	eval:3044-45:line11.9	
+467	1	24	obliged	+d	clean	G	eval:3044-45:line10.5	
+474	1	20	opinion		clean	G	eval:3044-45:line23.3 | eval:3044-45:line33.5 | eval:3044-45:line41.8	
+474	2	5	opportunity		clean	G	clean2:2916	
+475	1	17	or		clean	W	clean2:1652	
+476	1	2	orders		clean	G	eval:3044-45:line4.2	
+476	1	3	orders		clean	G	clean2:2916	
+477	2	24	other		clean	G	eval:3044-45:line21.6 | eval:3044-45:line31.8 | eval:3044-45:line44.10	
+484	1	14	packet		clean	W	clean2:1652	
+487	1	9	paper		clean	W	clean2:1652	
+500	2	28	permit		clean	G	clean2:2916	
+511	1	16	plan		clean	W	clean2:1652	
+515	2	11	political		clean	G	eval:3044-45:line16.8	
+516	2	11	political		conflict	W	clean2:1652	bank assigns 515.[11]= to LOC 1652, but 515.[11]= is the 3044-45 (G) code; W numbering would be 514
+520	1	9	praise		clean	G	eval:3044-45:line35.12	
+522	1	3			unread	W	wb:2877	
+522	2	2			unread	G	eval:3044-45:line27.9	
+524	2	9	precursor		clean	W	clean2:1652	
+531	1	9	primary		clean	G	eval:3044-45:line19.7	
+531	2	16	principle		clean	G	eval:3044-45:line19.8	
+532	2	2	private		clean	G	eval:3044-45:line33.8	
+533	1	20			unread	W	wb:2877	
+534	1	25	produce		clean	G	eval:3044-45:line7.8	
+537	1	22	property		clean	W	clean2:1652	
+538	1	7	proposed		clean	G	eval:3044-45:line21.3	
+540	1	11	protection		clean	W	clean2:1652	
+540	1	13	provisions		clean	G	eval:3044-45:line5.2	
+540	2	13	prudence		clean	G	eval:3044-45:line25.3	
+543	2	8		+ing	unread	G	eval:3044-45:line30.6	
+544	2	15	pursuit		clean	W	clean2:1652	
+545	2	11	put		clean	G	clean2:2916	
+547	1	16	quarter		clean	W	clean2:1652	
+551	2	20	personally		doubtful	W	wb:1652	bank marks uncertain
+555	1	12	reasons		conflict	G	eval:3044-45:line16.9	same word is 555.[19]- twice in the same letter: [12] is a misread [19]
+555	1	19	reason		clean	G	eval:3044-45:line17.10 | eval:3044-45:line12.1	
+556	1	11	receipt		clean	W	clean2:1652	
+556	1	13	receive		clean	G	clean2:2916 | eval:3044-45:line14.10	
+557	1	1			unread	W	wb:2877	
+557	2	1	recommend		clean	G	clean2:2916 | eval:3044-45:line6.2	
+557	2	9			unread	W	wb:1652	
+560	2	11	reflex		clean	G	eval:3044-45:line32.8	
+566	1	4	render		clean	G	eval:3044-45:line3.2	
+572	1	5	resuming	+ing	clean	G	eval:3044-45:line11.2	
+585	2	14	gave		nonmono	G	eval:3044-45:line4.1	word out of alphabetical order relative to the other anchors
+587	2	18	same		clean	G	eval:3044-45:line17.9 | eval:3044-45:line18.1 | eval:3044-45:line36.5	
+595	1	18	see		nonmono	G	eval:3044-45:line18.11	word out of alphabetical order relative to the other anchors
+598	2	3	second		clean	G	eval:3044-45:line33.3	
+600	1	13	seems	+s	clean	G	eval:3044-45:line44.2	
+603	1	6	sentiments		clean	G	eval:3044-45:line15.4	
+603	1	17	separation		clean	G	eval:3044-45:line40.4	
+605	2	13	settlements		clean	G	eval:3044-45:line24.1	
+612	1	10	showed		clean	G	eval:3044-45:line38.3	
+612	1	10			unread	G	wb:2916	
+626	1	11	sorry		conflict	G	eval:3044-45:line12.4	"sorry" is also 629.[16]-; one of the two plaintext words must be another word
+629	1	16	sorry		conflict	G	eval:3044-45:line2.1	"sorry" is also 626.[11]-; one of the two plaintext words must be another word
+629	2	2	sovereign		clean	G	eval:3044-45:line34.10 | eval:3044-45:line37.6	
+632	2	6	speculated	+d	clean	G	eval:3044-45:line27.4	
+648	1	8			unread	G	wb:2916	
+648	1	19	stringent		clean	G	eval:3044-45:line16.7	
+649	2	14	strong		clean	W	clean2:1652	
+652	1	18	subject		clean	G	clean2:2916	
+654	1	2			unread	G	eval:3044-45:line18.4	
+660	1	10	supported		clean	G	eval:3044-45:line16.4	
+672	1	8	tell		clean	G	eval:3044-45:line14.6	
+672	1	9	tell		clean	G	clean2:2916	
+675	1	20	than		clean	G	eval:3044-45:line42.5	
+677	1	13	therefore		clean	G	eval:3044-45:line34.11	
+678	2	6	this		clean	G	clean2:2916 | eval:3044-45:line10.2	
+678	2	16	this		doubtful	G	wb:2916	only in the uncleaned bank
+682	1	22	timely		clean	G	clean2:2916	
+689	2	3	transact		clean	G	clean2:2916	
+689	2	4	transaction		clean	G	eval:3044-45:line33.9	
+697	1	15	true		clean	W	clean2:2877	
+698	1	8	truth		clean	W	clean2:1633	
+704	2	2	vary		clean	G	eval:3044-45:line15.8	
+720	1	4	undertake		clean	G	clean2:2916	
+725	2	12	uninformed		clean	W	clean2:1652	
+726	1	13	union		clean	G	eval:3044-45:line34.8 | eval:3044-45:line40.12	
+726	1	18	united	+d	clean	G	eval:3044-45:line36.12	
+740	1	8	understanding		doubtful	W	wb:1652	bank marks uncertain
+743	2	8	us		clean	G	clean2:2916	
+743	2	12	use		clean	G	clean2:2916	
+746	2	3	wanton		clean	G	eval:3044-45:line34.4	
+748	2	13	water		clean	G	eval:3044-45:line21.11	
+752	1	10	whatsoever		clean	W	clean2:2877	
+755	2	24	whose		clean	W	clean2:1652	
+763	2	11	write		clean	W	clean2:1633	
+765	1	14	you		clean	W	clean2:1633	
+765	2	2	yourself		clean	W	clean2:1652	
+860	2	10	support		doubtful	W	wb:1652	only in the uncleaned bank; impossible page/entry number
